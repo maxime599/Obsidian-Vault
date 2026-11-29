@@ -62,7 +62,7 @@ La distribution se fait à partir de quatre bornes :
 $$v_1(t) = V\sqrt{2}\sin(\omega t)$$
 $$v_2(t) = V\sqrt{2}\sin\left(\omega t - \frac{2\pi}{3}\right)$$
 $$v_3(t) = V\sqrt{2}\sin\left(\omega t - \frac{4\pi}{3}\right)$$
-<!--SR:!2026-11-25,2,170-->
+<!--SR:!2026-12-02,3,170-->
 
 ### C. Vecteurs de Fresnel associés
 On déduit des équations horaires les vecteurs suivants :
@@ -72,7 +72,7 @@ Le système est **équilibré direct** :
 - Système **Équilibré** car la construction de Fresnel montre que :: $\vec{V}_1 + \vec{V}_2 + \vec{V}_3 = \vec{0} \implies v_1 + v_2 + v_3 = 0$.
 <!--SR:!2026-12-09,15,290-->
 - Système **Direct** car :: un observateur immobile verrait les vecteurs défiler devant lui dans l'ordre $1, 2, 3$.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-15,16,290-->
 
 
 ## 3. Étude des tensions composées
@@ -101,7 +101,7 @@ $$u_{31}(t) = U\sqrt{2}\sin\left(\omega t - \frac{7\pi}{6}\right)$$
 ![[ENER1 triphasé.pdf#page=4&rect=306,430,556,520|ENER1 triphasé, p.4]] Relation fondamentale entre $U$ et $V$ : $$U = 2V\cos(30^\circ) = 2V\frac{\sqrt{3}}{2}$$
 $$\boxed{U = V\sqrt{3}}$$
 *Cette relation est toujours vraie quelle que soit la charge.*
-<!--SR:!2026-11-25,2,210-->
+<!--SR:!2026-12-05,6,230-->
 
 
 ## Concepts liés

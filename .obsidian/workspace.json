@@ -4,113 +4,48 @@
     "type": "split",
     "children": [
       {
-        "id": "2e686012ee4740a2",
+        "id": "8c2c97ce99810717",
         "type": "tabs",
+        "dimension": 52.59661835748793,
         "children": [
           {
-            "id": "e55f6b1a6a400925",
+            "id": "7343bc559e8cc4a8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 Concepts/Optique_géometrique/Miroir plan et miroir sphérique.md",
+                "file": "Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Miroir plan et miroir sphérique"
-            }
-          },
-          {
-            "id": "48d61c4fa8434a11",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "05 Ressources/DS années précédentes/Physique S1/Optique Géométrique (TSE)/TD1 - Optique (TSE).pdf",
-                "page": 1,
-                "left": 0,
-                "top": 845,
-                "zoom": 1.12
-              },
-              "icon": "lucide-file-text",
-              "title": "TD1 - Optique (TSE)"
-            }
-          },
-          {
-            "id": "e93a933373cb4b86",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Concepts/Optique_géometrique/Dioptre sphérique, dioptre plan et vergence.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Dioptre sphérique, dioptre plan et vergence"
-            }
-          },
-          {
-            "id": "f850ba8a6e01210c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Concepts/Optique_géometrique/Miroir plan et miroir sphérique.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Miroir plan et miroir sphérique"
-            }
-          },
-          {
-            "id": "59c7b3d5362e3af7",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE I-II-III.pdf",
-                "page": 16,
-                "left": -12,
-                "top": 417,
-                "zoom": 1.25390625
-              },
-              "icon": "lucide-file-text",
-              "title": "OPTIQUE GEOMETRIQUE I-II-III"
-            }
-          },
-          {
-            "id": "cc94bf84bcf8a0d9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Concepts/Optique_géometrique/Modèle des ondes électromagnétiques et indice de réfraction.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Modèle des ondes électromagnétiques et indice de réfraction"
-            }
-          },
-          {
-            "id": "d415736f56e58e37",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Concepts/Optique_géometrique/Lois de Snell-Descartes et réflexion totale.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lois de Snell-Descartes et réflexion totale"
+              "title": "Dashboard"
             }
           }
-        ],
-        "currentTab": 2
+        ]
+      },
+      {
+        "id": "30a04bc6d6c745d5",
+        "type": "tabs",
+        "dimension": 47.40338164251207,
+        "children": [
+          {
+            "id": "eb37ae1b29530519",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "05 Ressources/PDF Cours/TD ENER1.pdf",
+                "page": 4,
+                "left": -25,
+                "top": 789,
+                "zoom": 0.6098790322580645
+              },
+              "icon": "lucide-file-text",
+              "title": "TD ENER1"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -175,8 +110,8 @@
             "state": {
               "type": "group-tabs-history-view",
               "state": {},
-              "icon": "history",
-              "title": "Recent tab groups"
+              "icon": "lucide-ghost",
+              "title": "group-tabs-history-view"
             }
           }
         ]
@@ -200,8 +135,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 207.5,
-    "collapsed": true
+    "width": 207.5
   },
   "right": {
     "id": "94f8b3aa2bee7d17",
@@ -231,8 +165,8 @@
             "state": {
               "type": "copilot-chat-view",
               "state": {},
-              "icon": "message-square",
-              "title": "Copilot (Quick Chat)"
+              "icon": "lucide-ghost",
+              "title": "copilot-chat-view"
             }
           },
           {
@@ -334,8 +268,8 @@
             "state": {
               "type": "code-space-outline",
               "state": {},
-              "icon": "code",
-              "title": "Code outline"
+              "icon": "lucide-ghost",
+              "title": "code-space-outline"
             }
           },
           {
@@ -364,8 +298,8 @@
             "state": {
               "type": "copilot-agent-chat-view",
               "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
+              "icon": "lucide-ghost",
+              "title": "copilot-agent-chat-view"
             }
           },
           {
@@ -374,8 +308,18 @@
             "state": {
               "type": "gemini-agent-view",
               "state": {},
-              "icon": "sparkles",
-              "title": "Mode Agent"
+              "icon": "lucide-ghost",
+              "title": "gemini-agent-view"
+            }
+          },
+          {
+            "id": "14391aa6a2dd30f4",
+            "type": "leaf",
+            "state": {
+              "type": "github-copilot-chat-view",
+              "state": {},
+              "icon": "bot-message-square",
+              "title": "Copilot Chat"
             }
           }
         ],
@@ -396,6 +340,7 @@
       "templater-obsidian:Templater": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "3d-graph:3D Graph": false,
+      "copilot:Open Copilot Agent Chat": false,
       "easy-tikz:Easy TikZ": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-full-calendar:Open Full Calendar": false,
@@ -409,7 +354,6 @@
       "cmdr:Templater: Create MOC": false,
       "obsidian-spaced-repetition:Apprendre les flashcards": false,
       "code-space:Open code space dashboard": false,
-      "copilot:Open Copilot Agent Chat": false,
       "gemini-scribe:Gemini Scribe : Mode agent": false,
       "logic-electric-circuit-builder:New circuit": false,
       "group-tabs:Recent tab groups": false
@@ -417,6 +361,28 @@
   },
   "active": "aeb8dcd12e8ef37d",
   "lastOpenFiles": [
+    "Dashboard.md",
+    "02 Concepts/Électronique_numérique/Les bases du langage VHDL.md",
+    "01 Cours/Électronique_numérique/Suites portes logiques, Électronique_numérique 2026-09-10.md",
+    "02 Concepts/Elen-Ener/Puissances en régime triphasé et relèvement du facteur de puissance.md",
+    "02 Concepts/Elen-Ener/Couplages des récepteurs triphasés équilibrés (Étoile et Triangle).md",
+    "02 Concepts/Elen-Ener/Systèmes triphasés (Tensions simples et composées).md",
+    "02 Concepts/Elen-Ener/Représentation de Fresnel et dipôles élémentaires (R, L, C).md",
+    "02 Concepts/Elen-Ener/Grandeur sinusoïdale (Valeurs instantanée, moyenne, efficace et déphasage).md",
+    "01 Cours/Elen-Ener/Suites exos, Elen-Ener 2026-11-10.md",
+    "01 Cours/Elen-Ener/Rappel de cours sur les complexes et exos, Elen-Ener 2026-11-03.md",
+    "05 Ressources/PDF Cours/TD ENER1.pdf",
+    "01 Cours/Elen-Ener/Méthode général pour le partiel de TP, Elen-Ener 2026-11-03.md",
+    "01 Cours/Elen-Ener/Frenel et exos en TD , Elen-Ener 2026-11-02.md",
+    "01 Cours/Math/chapitre 5 nombres complé et trigo, Math 2026-10-23.md",
+    "01 Cours/Math/maths_chapitre_5_nombres_complexes_et_trigonom_trie.md",
+    "02 Concepts/Elen-Ener/Puissances en régime sinusoïdal et Théorème de Boucherot.md",
+    "Excalidraw/Drawing 2026-11-24 14.45.19.excalidraw.md",
+    "01 Cours/Elen-Ener/Les schémas, Elen-Ener 2026-11-24.md",
+    "05 Ressources/PDF Cours/ENER Schema-cours-TD.pdf",
+    "02 Concepts/Elen-Ener/Schéma et protection.md",
+    "Excalidraw/Drawing 2026-11-24 14.10.53.excalidraw.md",
+    "Untitled circuit.lecircuit",
     "02 Concepts/Optique_géometrique/Miroir plan et miroir sphérique.md",
     "05 Ressources/DS années précédentes/Physique S1/Optique Géométrique (TSE)/TD1 - Optique (TSE).pdf",
     "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE I-II-III.pdf",
@@ -425,33 +391,12 @@
     "02 Concepts/Optique_géometrique/Dioptre sphérique, dioptre plan et vergence.md",
     "01 Cours/Optique_géometrique/TD1, Optique_géometrique 2026-10-21.md",
     "01 Cours/Info/Les types composés, Info 2026-11-23.md",
-    "01 Cours/Elen-Ener/Les schémas, Elen-Ener 2026-11-24.md",
     "Excalidraw/Drawing 2026-11-24 14.32.01.excalidraw.md",
-    "Excalidraw/Drawing 2026-11-24 14.45.19.excalidraw.md",
-    "02 Concepts/Info/Syntaxe et structure de base en C - C++.md",
-    "02 Concepts/Info/Syntaxe et structure en algorithmique.md",
-    "01 Cours/Elen-Ener/Amplificateur opérationnel ou AOP, Elen1 2026-09-28.md",
-    "Dashboard.md",
-    "05 Ressources/PDF Cours/ENER Schema-cours-TD.pdf",
-    "Untitled circuit.lecircuit",
-    "Excalidraw/Drawing 2026-11-24 14.07.07.excalidraw.md",
-    "01 Cours/Elen-Ener/TP1 Matéo BESQUEUT Maxime BRUEL , Elen1 2026-09-29.md",
-    "01 Cours/Elen-Ener/exos sur l'aop, Elen1 2026-10-01.md",
-    "02 Concepts/Elen-Ener/Montages de base à Amplificateur Opérationnel (AOP).md",
     "05 Ressources/PDF Cours/AOP Saturation.pdf",
     "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-2.json",
     "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-1.json",
-    "Circuit recovery/00_README.md",
     "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-0.json",
     "Circuit recovery",
-    "Excalidraw/Drawing 2026-11-24 14.10.53.excalidraw.md",
-    "05 Ressources/PDF Cours/SAÉ_1_Phase_06.pdf",
-    "01 Cours/SAé/Phase 5 et 6, SAé 2026-11-03.md",
-    "01 Cours/SAé/suite moteur, SAé 2026-11-24.md",
-    "01 Cours/Elen-Ener/Exos sur la triphasé, Elen-Ener 2026-11-17.md",
-    "Excalidraw/Drawing 2026-11-23 15.06.47.excalidraw.md",
-    "02 Concepts/Math/Structure de R et densité de Q.md",
-    "02 Concepts/Elen-Ener/Puissances en régime triphasé et relèvement du facteur de puissance.md",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123150613.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123143653.png",
     "05 Ressources/Pièces jointes collées/Pasted Image 20261103103703_583.png",

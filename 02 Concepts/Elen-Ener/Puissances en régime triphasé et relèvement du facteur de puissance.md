@@ -39,11 +39,11 @@ if (cache && cache.headings) {
 
 D'après le **théorème de Boucherot**, la puissance totale est la somme des puissances de chaque phase ($P = 3P_1$ et $Q = 3Q_1$). Pour un récepteur équilibré (en étoile ou en triangle) :
 - **Puissance active** (en W) : $P =$::$\sqrt{3} U I \cos\varphi$
-<!--SR:!2026-11-25,1,190-->
+<!--SR:!2026-12-01,2,190-->
 - **Puissance réactive** (en VAR) : $Q =$::$\sqrt{3} U I \sin\varphi$
 <!--SR:!2026-12-02,10,270-->
 - **Puissance apparente** (en VA) : $S =$::$\sqrt{3} U I$
-<!--SR:!2026-11-25,2,150-->
+<!--SR:!2026-11-30,1,130-->
 - **Facteur de puissance** : $k =$$\frac{P}{S} = \cos\varphi$
 
 
@@ -52,15 +52,15 @@ D'après le **théorème de Boucherot**, la puissance totale est la somme des pu
 ### Montage à 1 wattmètre (charge équilibrée) :
 ![[ENER1 triphasé.pdf#page=10&rect=276,636,533,770|ENER1 triphasé, p.10]]
   - Puissance lue sur 1 Wattmère en triphasé : $P' =$::$V I \cos\varphi$
-<!--SR:!2026-11-25,1,130-->
+<!--SR:!2026-11-30,1,130-->
   - Puissance totale absorbée sur 1 Wattmère en triphasé : $P =$::$\sqrt{3} U I \cos\varphi = 3 P'$
-<!--SR:!2026-11-25,1,130-->
+<!--SR:!2026-11-30,1,130-->
 ### Méthode des 2 Wattmètres :
 ![[ENER1 triphasé.pdf#page=10&rect=68,268,486,461|ENER1 triphasé, p.10]]
   - Puissance active totale sur 2 Wattmère en triphasé : $P =$::$P_{W1} + P_{W2}$
-<!--SR:!2026-11-27,7,250-->
+<!--SR:!2026-12-24,25,270-->
   - Puissance réactive totale (2 Wattmère en triphasé): $Q =$::$\sqrt{3} (P_{W1} - P_{W2})$
-<!--SR:!2026-11-25,1,130-->
+<!--SR:!2026-11-30,1,130-->
 
 
 ## 3. Tableau récapitulatif
@@ -76,7 +76,7 @@ Relation entre U et V pour les deux triphasés :: $V = \frac{U}{\sqrt{3}}$
 | **Puissance réactive ($Q$)**  |   $\sqrt{3} U I \sin\varphi$    |   $\sqrt{3} U I \sin\varphi$    |
 | **Puissance apparente ($S$)** |         $\sqrt{3} U I$          |         $\sqrt{3} U I$          |
 | **Pertes Joule ($P_J$)**      |       $\frac{3}{2} R I^2$       |       $\frac{3}{2} R I^2$       |
-<!--SR:!2026-12-03,11,270!2026-11-27,5,230-->
+<!--SR:!2026-12-03,11,270!2026-12-15,16,250-->
 
 
 ## 4. Relèvement du facteur de puissance
@@ -84,7 +84,7 @@ Relation entre U et V pour les deux triphasés :: $V = \frac{U}{\sqrt{3}}$
 ### Couplage des condensateurs en triangle
 ![[ENER1 triphasé.pdf#page=11&rect=64,80,286,262|ENER1 triphasé, p.11]]
   - Puissance réactive d'un condensateur (Couplage des condensateurs en triangle): $Q_{C1} =$::$-C \omega U^2$
-<!--SR:!2026-11-25,2,150-->
+<!--SR:!2026-12-03,4,170-->
   - Puissance réactive totale (Couplage des condensateurs en triangle): $Q_C =$::$-3 C \omega U^2 = Q' - Q$
 <!--SR:!2026-12-03,10,270-->
 ![[ENER1 triphasé.pdf#page=12&rect=55,622,557,776|ENER1 triphasé, p.12]]

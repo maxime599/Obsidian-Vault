@@ -54,7 +54,7 @@ $R_{eq}$ si les résistances sont en dérivation :: $$\frac{1}{R_{\text{eq}}} = 
 ### Cas particuliers usuels
 
 - **$R_{eq}$ si deux résistances en parallèle** ::  $$R_{\text{eq}} = \frac{R_1 \cdot R_2}{R_1 + R_2}$$
-<!--SR:!2026-11-29,54,310-->
+<!--SR:!2027-07-19,232,330-->
 
 - **$R_{eq}$ si $n$ résistances identiques de valeur $R$ en parallèle** ::  $$R_{\text{eq}} = \frac{R}{n}$$
 <!--SR:!2026-12-02,57,310-->

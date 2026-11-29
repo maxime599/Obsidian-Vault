@@ -82,6 +82,6 @@ Pour manipuler des types composés, il faut les définir avant les fonctions, do
 ## À retenir
 -
 ## Travail à faire
-- [ ] ajouter aux concepts
+- [x] ajouter aux concepts
 
 

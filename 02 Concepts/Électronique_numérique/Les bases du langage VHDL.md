@@ -50,7 +50,7 @@ L'entité décrit le composant tel qu'on le perçoit de l'extérieur (son nom, s
 <!--SR:!2026-12-05,15,290-->
 - **Types de port** :
   - `STD_LOGIC` :: Signal sur un seul bit.
-<!--SR:!2026-11-25,10,270-->
+<!--SR:!2027-01-06,38,290-->
   - `STD_LOGIC_VECTOR` :: Bus de plusieurs bits.
 <!--SR:!2026-12-04,14,290-->
 
@@ -88,7 +88,7 @@ s <= b WHEN a = '1' ELSE
      f; -- Cas par défaut indispensable
 ```
 *Note :* Les conditions sont évaluées dans l'ordre d'écriture, et cette structure instancie une suite de ==multiplexeurs==.
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-08,40,290-->
 
 ### B. Affectation sélective (`WITH ... SELECT ... WHEN`)
 L'affectation sélective est idéale pour tester les différentes valeurs possibles d'un signal de sélection unique (comme dans un codeur ou un multiplexeur) :

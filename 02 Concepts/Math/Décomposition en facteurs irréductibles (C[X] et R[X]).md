@@ -38,7 +38,7 @@ if (cache && cache.headings) {
 ## 1. Décomposition dans $\mathbb{C}[X]$ (Théorème de D'Alembert-Gauss)
 
 - **Théorème de D'Alembert-Gauss** :: Tout polynôme non constant de $\mathbb{C}[X]$ admet au moins une racine dans $\mathbb{C}$.
-<!--SR:!2026-11-29,9,190-->
+<!--SR:!2026-12-24,25,210-->
 - **Forme de la décomposition** : Tout polynôme $P(X) \in \mathbb{C}[X]$ de degré $n$ se décompose de façon unique sous la forme ::$$P(X) = a_n \prod_{i=1}^{p} (X - \alpha_i)^{r_i}$$
 <!--SR:!2026-12-08,18,230-->
   où $a_n$ est le coefficient dominant, $\alpha_i$ les racines distinctes de multiplicités $r_i$, et $\sum_{i=1}^{p} r_i = n$.

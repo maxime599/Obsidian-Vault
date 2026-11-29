@@ -41,7 +41,7 @@ if (cache && cache.headings) {
 - L'énergie d'une onde électromagnétique est quantifiée : elle est composée de quanta énergétiques appelés **photons**.
 - Un photon est une particule de masse nulle et de charge nulle se déplaçant à la vitesse de la lumière. Il n'est détecté que lors de ==son interaction avec la matière==.
 - **Énergie d'un photon** ::$$E = h \cdot f$$
-<!--SR:!2026-11-28,26,290-->
+<!--SR:!2027-03-14,105,310-->
   *(où $h \approx 6{,}6 \cdot 10^{-34}\text{ J}\cdot\text{s}$ est la constante de Planck, et $f$ la fréquence).*
 
 

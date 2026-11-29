@@ -59,7 +59,7 @@ Un algorithme bien structuré se divise en deux parties principales :
 
 - **Entrées / Sorties** :
   - `Ecrire(...)` ::: Affiche du texte ou la valeur d'une variable à l'écran.
-<!--SR:!2026-11-29,54,310!2026-12-08,63,310-->
+<!--SR:!2027-07-20,233,330!2026-12-08,63,310-->
   - `Lire(...)` ::: Interrompt l'exécution pour récupérer une valeur saisie par l'utilisateur.
 <!--SR:!2026-12-09,62,310!2026-12-02,57,310-->
 - **Affectation ($\leftarrow$)** ::: Attribue une valeur ou le résultat d'une expression à une variable
@@ -135,7 +135,7 @@ Début
 	FinSi
 ```
 On peut représenter ça sous forme de graphe
-<!--SR:!2026-11-28,30,270-->
+<!--SR:!2027-02-18,81,270-->
 
 
 Syntaxe Selon en algo :
@@ -161,7 +161,7 @@ Début
 
 **Déclaration et accès**
 - Exemple de déclaration d'un tableau en algo :: `ex_tableau : tableau de 3 entiers := {1, 2, 3}`
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-09,41,290-->
 - Accès à un élément d'un tableau en algo:: `ex_tableau[1]` (pour cibler l'indice 1)
 <!--SR:!2026-12-06,16,290-->
 

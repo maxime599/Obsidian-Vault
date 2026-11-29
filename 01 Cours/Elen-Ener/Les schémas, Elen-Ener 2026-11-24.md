@@ -9,7 +9,9 @@ tags:
   - cours
   - Elen-Ener
 Concepts:
+  - "[[Schéma et protection]]"
 Ressources:
+  - "[[ENER Schema-cours-TD.pdf]]"
 ---
 
 ```dataviewjs
@@ -81,7 +83,7 @@ Pour pouvoir couper à tout moment les circuit, on utilise un <font color="#ff00
 Pour proteger l'installation, on utilise un contact de précoupure Q qui va couper le courant avant que l'on coupe le les fusibles (pour éviter d'avoir des éteincelle à ce niveau)
 
 Protéction des individus, du matériel et de l'installation
-![[Untitled circuit.lecircuit]]
+
 
 ## Exercices
 
@@ -90,5 +92,5 @@ Protéction des individus, du matériel et de l'installation
 -
 ## Travail à faire
 
-- [ ] ajouter aux conceptes
+- [x] ajouter aux conceptes
 

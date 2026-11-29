@@ -59,7 +59,7 @@ Pour toute fraction rationnelle non nulle $F(X)$, il existe un unique couple de 
 - $D(X)$ est un polynôme unitaire (coefficient dominant égal à $1$).
 - $N(X)$ et $D(X)$ n'ont aucune racine complexe en commun.
 - $F(X) = \frac{N(X)}{D(X)}$.
-<!--SR:!2026-11-25,2,230-->
+<!--SR:!2026-11-30,1,210-->
 
 Ce quotient est appelé le **représentant irréductible** de $F(X)$. La fraction rationnelle nulle a pour représentant $\frac{0}{1}$.
 

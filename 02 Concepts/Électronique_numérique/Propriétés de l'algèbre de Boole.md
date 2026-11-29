@@ -72,7 +72,7 @@ Ces théorèmes permettent de réduire directement la taille d'une équation :
 - $a \cdot (a \lor b)$ = ==$a$==
 - $a \lor (\bar{a} \cdot b)$ = ==$a \lor b$==
 - $a \cdot (\bar{a} \lor b)$ = ==$a \cdot b$==
-<!--SR:!2026-12-09,62,310!2026-12-27,49,290!2026-11-29,54,310!2026-12-15,63,270-->
+<!--SR:!2026-12-09,62,310!2026-12-27,49,290!2027-07-16,229,330!2026-12-15,63,270-->
 
 
 ## 3. Lois de De Morgan

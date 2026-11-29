@@ -37,7 +37,7 @@ if (cache && cache.headings) {
 
 - **Récepteurs triphasés** : Composés de trois dipôles identiques d'impédance $Z$.
 - **Courants par phase ($J$)** :: Courants traversant les éléments $Z$ du récepteur triphasé.
-<!--SR:!2026-11-29,7,250-->
+<!--SR:!2026-12-25,26,270-->
 - **Courants en ligne ($I$)** :: Courants circulant dans les fils du réseau triphasé.
 <!--SR:!2026-12-07,15,290-->
 ![[ENER1 triphasé.pdf#page=5&rect=122,651,491,778|ENER1 triphasé, p.5]]
@@ -53,7 +53,7 @@ Les impédances sont reliées en étoile.
 ### Pertes par effet Joule :
 ![[ENER1 triphasé.pdf#page=7&rect=126,669,464,782|ENER1 triphasé, p.7]]
   - Pour une phase en triphasé étoile : $P_{J1} =$::$r I^2$
-<!--SR:!2026-11-25,1,150-->
+<!--SR:!2026-11-30,1,130-->
   - Résistance vue entre deux bornes dans un triphasé étoile :: $R = 2r \implies r = \frac{R}{2}$
 <!--SR:!2026-12-03,11,270-->
   - Pour le récepteur complet en triphasé étoile : $P_J =$::$3 P_{J1} = 3 r I^2 = \frac{3}{2} R I^2$
@@ -70,7 +70,7 @@ $$i_1 = j_{12} - j_{31} \implies \vec{I}_1 = \vec{J}_{12} - \vec{J}_{31}$$
   $$i_2 = j_{23} - j_{12} \implies \vec{I}_2 = \vec{J}_{23} - \vec{J}_{12}$$
   $$i_3 = j_{31} - j_{23} \implies \vec{I}_3 = \vec{J}_{31} - \vec{J}_{23}$$
   Pour un système équilibré en triphasé triangle ($I_1 = I_2 = I_3 = I$ et $J_{12} = J_{23} = J_{31} = J$) (relation entre $I$ et $J$) ::$$I = J\sqrt{3} \iff J = \frac{I}{\sqrt{3}}$$ ![[ENER1 triphasé.pdf#page=8&rect=45,494,327,642|ENER1 triphasé, p.8]]
-<!--SR:!2026-11-27,5,230-->
+<!--SR:!2026-12-16,17,250-->
 ### Pertes par effet Joule :
 ![[ENER1 triphasé.pdf#page=8&rect=46,65,282,177|ENER1 triphasé, p.8]]
   - Résistance équivalente vue entre deux bornes en triphasé triangle :: $R = \frac{2r \cdot r}{2r + r} = \frac{2}{3} r \implies r = \frac{3}{2} R$

@@ -52,13 +52,15 @@ En prenant la tension $u$ comme origine des phases ($\vec{U}$ porté par l'axe d
   - Efficaces : $U = R \cdot I$
 
 ### B. Condensateur parfait $C$
-- Déphasage : $\varphi = -\frac{\pi}{2}$ ($i$ est en avance de $\frac{\pi}{2}$ sur $u$).
+- Déphasage : $\varphi = -\frac{\pi}{2}$ ($i$ est en ::avance de $\frac{\pi}{2}$ sur $u$).
+<!--SR:!2026-12-03,4,270-->
 - Régime sinusoïdal :
   - Instantané : $i(t) = C \cdot \frac{\text{d}u(t)}{\text{d}t}$
   - Efficaces : $U = \frac{1}{C\omega} I$
 
 ### C. Bobine purement inductive $L$
-- Déphasage : $\varphi = +\frac{\pi}{2}$ ($i$ est en retard de $\frac{\pi}{2}$ sur $u$).
+- Déphasage : $\varphi = +\frac{\pi}{2}$ ($i$ est en:: retard de $\frac{\pi}{2}$ sur $u$).
+<!--SR:!2026-12-03,4,270-->
 - Régime sinusoïdal :
   - Instantané : $u(t) = L \cdot \frac{\text{d}i(t)}{\text{d}t}$
   - Efficaces : $U = L\omega I$
@@ -66,7 +68,7 @@ En prenant la tension $u$ comme origine des phases ($\vec{U}$ porté par l'axe d
 
 ## 3. Exercice d'application : Circuit $RL$ en série
 
-### Enoncé
+### Énonce
 Un générateur délivre une tension alternative sinusoïdale $u(t)$ et alimente une résistance $R$ en série avec une inductance $L$. 
 1. Faire un schéma en plaçant les différentes tensions et courants ($U_r$, $U_l$, $U$ et $I$). 
 2. L’intensité $I$ qui circule dans le montage est $I = 240\text{ mA}$, calculer les tensions $U_R$ et $U_L$ si $R = 100\ \Omega$, $L = 0{,}02\text{ H}$ et $f = 1\text{ kHz}$. 

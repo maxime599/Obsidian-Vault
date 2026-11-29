@@ -9,10 +9,11 @@ tags:
   - cours
   - Elen-Ener
 Concepts:
+  - "[[Grandeur sinusoïdale (Valeurs instantanée, moyenne, efficace et déphasage)]]"
 Ressources:
   - "[[TD ENER1.pdf]]"
 ---
-s0
+
 ```dataviewjs
 let current = dv.current();
 let pages = dv.pages(`"${current.file.folder}"`)
@@ -63,7 +64,7 @@ $\underline{Z_{C}} = -\frac{j}{C\omega} = -\frac{j}{50*10^{-6}*2*\pi*50} = -63.7
 **3.** $\underline{Z}_{eq}=\underline{Z}_{R}+\underline{Z}_{C} = \boxed{100-63.7j} = \boxed{118.6e^{-0.567j}}$
 
 **4.** $\underline{E}=\underline{Z}_{eq}*I \implies \underline{I} = \frac{\underline{E}}{\underline{Z}_{eq}}$
-$\underline{I} = 0.843e^{0.0567j}$
+$\underline{I} = 0.843e^{0.567j}$
 $i(t) = 0.843\sqrt{ 2 }*\sin(2\pi*50*t+0.567)$
 
 **5.** 

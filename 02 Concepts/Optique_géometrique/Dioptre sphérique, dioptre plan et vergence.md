@@ -36,33 +36,33 @@ if (cache && cache.headings) {
 ### A. Définition et typologie
 Surface sphérique séparant deux milieux d'indices $n$ et $n'$, possédant un centre $C$ et un rayon de courbure $R = \overline{SC}$.
 - **Dioptre concave :** Rayon de courbure :: $R < 0$.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-10,11,270-->
 - **Dioptre convexe :** Rayon de courbure :: $R > 0$.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-15,16,290-->
 
 ### B. Relations de conjugaison, foyers et vergence
 - **Origine au sommet $S$** (Relations de conjugaison pour les dioptres sphériques) ::$$\frac{n'}{\overline{SA'}} - \frac{n}{\overline{SA}} = \frac{n' - n}{\overline{SC}}$$
-<!--SR:!2026-11-26,3,250-->
+<!--SR:!2026-12-11,12,270-->
 - **Origine au centre de courbure $C$** (Relations de conjugaison pour les dioptres sphériques)::$$\frac{n'}{\overline{CA'}} - \frac{n}{\overline{CA}} = \frac{n' - n}{\overline{CS}}$$
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-07,8,250-->
 - **Foyers $F$ et $F'$** :
 Méthode de détermination des foyers à partir des relations de conjugaison : :On prend $\overline{SA} = \infty$ pour déterminer $f' =\overline{SF'}=\overline{SA'}$ et $\overline{SA'} = \infty$ pour déterminer le foyer objet $f =\overline{SF}=\overline{SA}$.
   - Foyer image $F'$ : $\overline{SF'} = \frac{n'}{n' - n}\overline{SC} = f'$
   - Foyer objet $F$ : $\overline{SF} = -\frac{n}{n' - n}\overline{SC} = f$
   *(Les foyers ne sont ni symétriques par rapport à $S$, ni conjugués).*
 - **Vergence du dioptre ($\Phi$)** ::$$\Phi = \frac{n'}{\overline{SF'}} = -\frac{n}{\overline{SF}} = \frac{n' - n}{\overline{SC}}$$
-<!--SR:!2026-11-26,3,250-->
+<!--SR:!2026-12-08,9,250-->
   *(Unité : Dioptrie $\delta$ ou $\text{m}^{-1}$)*
 - **Formule de Newton** (origine aux foyers, avec $\overline{FA} = \sigma$ et $\overline{F'A'} = \sigma'$) ::$$f \cdot f' = \sigma \cdot \sigma'$$
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-15,16,290-->
 
 ### C. Construction géométrique et grandissement
 - **Dioptre convergent** ($\Phi > 0$) (foyer et image réels ou pas):: foyers réels, objet réel donne image réelle.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-15,16,290-->
 - **Dioptre divergent** ($\Phi < 0$) (foyer et image réels ou pas):: foyers virtuels, objet réel donne image virtuelle.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-13,14,290-->
 - **Grandissement transversal ($\gamma$)** (Dioptre sphérique)::$$\gamma = \frac{\overline{A'B'}}{\overline{AB}} = \frac{\overline{CA'}}{\overline{CA}} = \frac{n}{n'} \frac{\overline{SA'}}{\overline{SA}} = -\frac{f}{\sigma} = -\frac{\sigma'}{f'}$$
-<!--SR:!2026-11-25,2,230-->
+<!--SR:!2026-12-04,5,230-->
 
 
 ## 2. Le dioptre plan

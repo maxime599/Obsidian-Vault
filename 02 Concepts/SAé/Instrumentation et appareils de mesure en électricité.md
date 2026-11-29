@@ -58,7 +58,7 @@ if (cache && cache.headings) {
 **Multimètre numérique** :
 ??
 - Appareil polyvalent permettant de mesurer plusieurs grandeurs physiques : tension (voltmètre), intensité (ampèremètre), résistance (ohmmètre) et capacité (capacimètre).
-<!--SR:!2026-12-14,67,310!2026-11-29,54,310-->
+<!--SR:!2026-12-14,67,310!2027-07-18,231,330-->
 
 **Oscilloscope** :
 ??

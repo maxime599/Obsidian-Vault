@@ -9,6 +9,7 @@ tags:
   - cours
   - Elen-Ener
 Concepts:
+  - "[[Grandeur sinusoïdale (Valeurs instantanée, moyenne, efficace et déphasage)]]"
 Ressources:
   - "[[TD ENER1.pdf]]"
 ---

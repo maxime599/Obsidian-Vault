@@ -38,16 +38,16 @@ if (cache && cache.headings) {
 - $S$ : Sommet du miroir.
 - $C$ : Centre de courbure du miroir.
 - **Miroir concave :** $\overline{SC}$ ::< $0$.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-14,15,290-->
 - **Miroir convexe :** $\overline{SC}$ ::> $0$.
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-14,15,290-->
 
 ### B. Relation de conjugaison et foyers
 - **Relation de conjugaison (origine au sommet)** (Miroir sphérique)::$$\frac{1}{\overline{SA}} + \frac{1}{\overline{SA'}} = \frac{2}{\overline{SC}}$$
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-15,16,290-->
 - **Positions des foyers $F$ et $F'$** :
   Les foyers objet et image sont **==confondus==** pour le miroir sphérique ($\overline{SF} = \overline{SF'} = \frac{\overline{SC}}{2}$).
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-14,15,290-->
 
 ### C. Construction géométrique et grandissement
 - **Construction géométrique** :
@@ -55,14 +55,14 @@ if (cache && cache.headings) {
   - Le rayon issu de $B$ passant par $C$ se réfléchit sur lui-même (non dévié).
   - Le rayon issu de $B$ passant par $F$ se réfléchit parallèlement à l'axe.
 - **Grandissement transversal** (Miroir sphérique)::$$\gamma = -\frac{\overline{SA'}}{\overline{SA}}$$
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-01,2,250-->
 
 
 ## 2. Miroir plan
 
 Le rayon de courbure d'un miroir plan est infini ($\overline{SC} = \infty$) :
 La relation de conjugaison devient alors (miroir plan)::$$\frac{1}{\overline{SA}} + \frac{1}{\overline{SA'}} = 0 \implies \overline{SA} = -\overline{SA'}$$
-<!--SR:!2026-11-26,4,270-->
+<!--SR:!2026-12-13,14,290-->
 
 - $A$ et $A'$ sont **symétriques** par rapport au miroir.
 - **Grandissement transversal :** $\gamma = 1$.

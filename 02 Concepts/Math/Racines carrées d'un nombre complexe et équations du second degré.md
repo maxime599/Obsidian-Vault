@@ -79,7 +79,7 @@ Soit l'équation $a z^2 + b z + c = 0$ avec $a, b, c \in \mathbb{C}$ et $a \neq 
 2. **Recherche d'une racine carrée de $\Delta$** :
    On cherche un complexe $\delta \in \mathbb{C}$ tel que $\delta^2 = \Delta$.
 3. **Solutions** de l'équation du second degré ::$$z_1 = \frac{-b + \delta}{2a} \quad \text{et} \quad z_2 = \frac{-b - \delta}{2a}$$
-<!--SR:!2026-11-27,43,290-->
+<!--SR:!2027-05-21,173,310-->
 4. **Factorisation** :
    $$a z^2 + b z + c = a(z - z_1)(z - z_2)$$
 

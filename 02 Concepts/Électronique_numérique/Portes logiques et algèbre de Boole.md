@@ -184,7 +184,7 @@ Cette fonction est appelée ==universelle== car elle permet de créer toutes les
 
 La sortie est vraie (1) si et seulement si toutes les entrées sont fausses (0). Elle correspond à l'inverse de la fonction OU.
 - Équation porte NOR ::: $s = \overline{a \lor b}$
-<!--SR:!2026-12-06,61,310!2026-11-29,54,310-->
+<!--SR:!2026-12-06,61,310!2027-07-17,230,330-->
 - Table de vérité porte NOR:
 ??
 | **a** | **b** | **s** |
@@ -206,7 +206,7 @@ La sortie est vraie (1) si et seulement si toutes les entrées sont fausses (0).
 
 La sortie est vraie (1) si et seulement si les deux entrées ont le même état logique.
 - Équation porte XNOR ::: $s = \overline{a \oplus b}$
-<!--SR:!2026-11-29,54,310!2026-11-30,55,310-->
+<!--SR:!2027-07-21,234,330!2026-11-30,55,310-->
 - Table de vérité porte XNOR:
 ??
 | **a** | **b** | **s** |

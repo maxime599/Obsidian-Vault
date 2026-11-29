@@ -37,7 +37,7 @@ if (cache && cache.headings) {
 ## 1. Pôles et évaluation
 
 - **Pôles** : Soit $F(X)$ une fraction rationnelle non nulle de représentant irréductible $\frac{N(X)}{D(X)}$. Un **pôle d'ordre $n$** de $F(X)$ est :: une racine d'ordre $n$ de $D(X)$.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-11,12,270-->
 - **Évaluation et fonction rationnelle** : Pour tout $x \in \mathbb{K}$ qui n'est pas un pôle ($D(x) \neq 0$), la valeur de $F(X)$ en $x$ est $F(x) = \frac{N(x)}{D(x)}$. On associe ainsi à $F(X)$ une **fonction rationnelle** définie sur $\mathbb{K}$ privé de ses pôles.
 
 

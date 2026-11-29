@@ -58,7 +58,7 @@ La valeur moyenne $\overline{x}$ d'une grandeur périodique $x(t)$ de période $
 
 ### B. Valeur efficace
 La valeur efficace $Y$ d'une grandeur périodique $y(t)$ se calcule par ::$$Y = \sqrt{\frac{1}{T} \int_{T} y^2(t) \, \text{d}t}$$
-<!--SR:!2026-11-25,10,250-->
+<!--SR:!2027-01-03,35,270-->
 Pour un signal purement sinusoïdal :
 $$U = \frac{\hat{U}}{\sqrt{2}}$$
 *Mesure* : Voltmètre numérique TRMS (Root Mean Square) en position AC + DC.
@@ -70,7 +70,7 @@ Les grandeurs sinusoïdales s'écrivent :
 ?
 - $u(t) = \hat{U} \cos(\omega t + \varphi_u)$
 - $i(t) = \hat{I} \cos(\omega t + \varphi_i)$
-<!--SR:!2026-11-27,5,230-->
+<!--SR:!2026-12-16,17,250-->
 
 ![[Pasted image 20261102141819.png]]
 

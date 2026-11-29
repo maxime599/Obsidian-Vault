@@ -19,9 +19,9 @@ FROM "01 Cours"
 WHERE !completed
 GROUP BY regexreplace(file.folder, ".*/", "")
 ```
-- [ ] Ajouter l'auto aux concepts
 - [ ] ajouter les deux CM d'optique aux concepts
-- [ ] réviser pour l'optique
+- [ ] ajouter le CM de math aux concepts 
+- [x] réviser pour ENER
 
 
 # Derniers concepts vus aujourd'hui
