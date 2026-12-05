@@ -46,7 +46,7 @@ Soit un dipôle soumis à $u(t)$ et traversé par $i(t)$, déphasés d'un angle 
 - **Puissance réactive $Q$** (en Volt-Ampères Réactifs, VAR) ::$$Q = U \cdot I \sin\varphi$$
 <!--SR:!2026-12-12,25,270-->
 - **Puissance apparente $S$** (en Volt-Ampères, VA) ::$$S = U \cdot I = \sqrt{P^2 + Q^2}$$
-<!--SR:!2026-12-02,15,230-->
+<!--SR:!2027-01-21,49,250-->
 - **Facteur de puissance $k$** ::$$k = \cos\varphi = \frac{P}{S}$$
 <!--SR:!2026-12-07,20,230-->
 

@@ -55,7 +55,7 @@ if (cache && cache.headings) {
   - Le rayon issu de $B$ passant par $C$ se réfléchit sur lui-même (non dévié).
   - Le rayon issu de $B$ passant par $F$ se réfléchit parallèlement à l'axe.
 - **Grandissement transversal** (Miroir sphérique)::$$\gamma = -\frac{\overline{SA'}}{\overline{SA}}$$
-<!--SR:!2026-12-01,2,250-->
+<!--SR:!2026-12-04,1,230-->
 
 
 ## 2. Miroir plan

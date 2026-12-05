@@ -40,7 +40,7 @@ if (cache && cache.headings) {
 
 Des résistances sont dites en **série** lorsqu'elles sont traversées par un même courant.
 $R_{eq}$ si les résistances sont en séries :: $$R_{\text{eq}} = R_1 + R_2 + \dots + R_n = \sum_{i=1}^{n} R_i$$
-<!--SR:!2026-12-03,58,310-->
+<!--SR:!2027-08-09,249,330-->
 
 - La résistance équivalente est supérieure à la plus grande des résistances du groupement.
 
@@ -57,7 +57,7 @@ $R_{eq}$ si les résistances sont en dérivation :: $$\frac{1}{R_{\text{eq}}} = 
 <!--SR:!2027-07-19,232,330-->
 
 - **$R_{eq}$ si $n$ résistances identiques de valeur $R$ en parallèle** ::  $$R_{\text{eq}} = \frac{R}{n}$$
-<!--SR:!2026-12-02,57,310-->
+<!--SR:!2027-08-05,245,330-->
   *Exemple* : $1\,000$ résistances de $50\,\Omega$ en parallèle donnent :
   $$R_{\text{eq}} = \frac{50}{1\,000} = 0,05\,\Omega$$
 

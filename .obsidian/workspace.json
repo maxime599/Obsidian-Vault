@@ -4,12 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8c2c97ce99810717",
+        "id": "9624d6c807ac1b16",
         "type": "tabs",
-        "dimension": 52.59661835748793,
         "children": [
           {
-            "id": "7343bc559e8cc4a8",
+            "id": "5cd61f846ddf78bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -21,31 +20,37 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          }
-        ]
-      },
-      {
-        "id": "30a04bc6d6c745d5",
-        "type": "tabs",
-        "dimension": 47.40338164251207,
-        "children": [
+          },
           {
-            "id": "eb37ae1b29530519",
+            "id": "0c1ca2f97c18c7eb",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "05 Ressources/PDF Cours/TD ENER1.pdf",
-                "page": 4,
-                "left": -25,
-                "top": 789,
-                "zoom": 0.6098790322580645
+                "file": "01 Cours/Optique_géometrique/Chapitre 5 et 6, Optique_géometrique 2026-12-05.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "TD ENER1"
+              "icon": "lucide-file",
+              "title": "Chapitre 5 et 6, Optique_géometrique 2026-12-05"
+            }
+          },
+          {
+            "id": "7871a8b27756ce7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Concepts/Optique_géometrique/Exemples d'instruments d'optique et physiologie de l'œil.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Exemples d'instruments d'optique et physiologie de l'œil"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -135,7 +140,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 207.5
+    "width": 200
   },
   "right": {
     "id": "94f8b3aa2bee7d17",
@@ -318,6 +323,16 @@
             "state": {
               "type": "github-copilot-chat-view",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "github-copilot-chat-view"
+            }
+          },
+          {
+            "id": "8e30a53327a66116",
+            "type": "leaf",
+            "state": {
+              "type": "github-copilot-chat-view",
+              "state": {},
               "icon": "bot-message-square",
               "title": "Copilot Chat"
             }
@@ -355,48 +370,48 @@
       "obsidian-spaced-repetition:Apprendre les flashcards": false,
       "code-space:Open code space dashboard": false,
       "gemini-scribe:Gemini Scribe : Mode agent": false,
-      "logic-electric-circuit-builder:New circuit": false,
-      "group-tabs:Recent tab groups": false
+      "group-tabs:Recent tab groups": false,
+      "logic-electric-circuit-builder:New circuit": false
     }
   },
   "active": "aeb8dcd12e8ef37d",
   "lastOpenFiles": [
+    "02 Concepts/Optique_géometrique/Instruments d'optique (Puissance et grossissement).md",
+    "02 Concepts/Optique_géometrique/Exemples d'instruments d'optique et physiologie de l'œil.md",
+    "02 Concepts/Optique_géometrique/Systèmes centrés et formule de Gullstrand.md",
+    "02 Concepts/Optique_géometrique/Lentilles convergentes, divergentes et grandissement transversal.md",
+    "02 Concepts/Optique_géometrique/Lentilles minces et relations de conjugaison.md",
+    "01 Cours/Optique_géometrique/Chapitre 5 et 6, Optique_géometrique 2026-12-05.md",
+    "05 Ressources/DS années précédentes/Physique S1/Optique Géométrique (TSE)/2026 - DS2 - Optique (TSE).pdf",
+    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE VI.pdf",
+    "02 Concepts/Thermodynamique/Statique des fluides et poussée d'Archimède.md",
+    "05 Ressources/PDF Cours/chapitre_v_les_lentilles_minces.md",
+    "05 Ressources/PDF Cours/chapitre_vi_association_d_l_ments_optiques.md",
+    "05 Ressources/PDF Cours/chapitre_vi_association_d_l_ments_optiques.md.crdownload",
+    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE VI.pdf.crdownload",
     "Dashboard.md",
-    "02 Concepts/Électronique_numérique/Les bases du langage VHDL.md",
-    "01 Cours/Électronique_numérique/Suites portes logiques, Électronique_numérique 2026-09-10.md",
-    "02 Concepts/Elen-Ener/Puissances en régime triphasé et relèvement du facteur de puissance.md",
-    "02 Concepts/Elen-Ener/Couplages des récepteurs triphasés équilibrés (Étoile et Triangle).md",
-    "02 Concepts/Elen-Ener/Systèmes triphasés (Tensions simples et composées).md",
-    "02 Concepts/Elen-Ener/Représentation de Fresnel et dipôles élémentaires (R, L, C).md",
-    "02 Concepts/Elen-Ener/Grandeur sinusoïdale (Valeurs instantanée, moyenne, efficace et déphasage).md",
-    "01 Cours/Elen-Ener/Suites exos, Elen-Ener 2026-11-10.md",
-    "01 Cours/Elen-Ener/Rappel de cours sur les complexes et exos, Elen-Ener 2026-11-03.md",
-    "05 Ressources/PDF Cours/TD ENER1.pdf",
-    "01 Cours/Elen-Ener/Méthode général pour le partiel de TP, Elen-Ener 2026-11-03.md",
-    "01 Cours/Elen-Ener/Frenel et exos en TD , Elen-Ener 2026-11-02.md",
-    "01 Cours/Math/chapitre 5 nombres complé et trigo, Math 2026-10-23.md",
-    "01 Cours/Math/maths_chapitre_5_nombres_complexes_et_trigonom_trie.md",
-    "02 Concepts/Elen-Ener/Puissances en régime sinusoïdal et Théorème de Boucherot.md",
-    "Excalidraw/Drawing 2026-11-24 14.45.19.excalidraw.md",
-    "01 Cours/Elen-Ener/Les schémas, Elen-Ener 2026-11-24.md",
+    "05 Ressources/PDF Cours/chapitre_v_les_lentilles_minces.md.crdownload",
+    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE V.pdf",
+    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE V.pdf.crdownload",
+    "05 Ressources/Méthode lettre de motivation, annalyse et communication.md",
+    "02 Concepts/Math/Théorèmes de comparaison et d'encadrement pour les fonctions.md",
+    "02 Concepts/Math/Suites géométriques, séries et loi géométrique.md",
+    "02 Concepts/Math/Majorants, minorants et bornes supérieure et inférieure dans R.md",
+    "02 Concepts/Math/Théorème de comparaison pour les suites.md",
+    "02 Concepts/Math/Théorème d'encadrement (des gendarmes).md",
+    "02 Concepts/Math/Suites monotones, adjacentes et suites complexes.md",
+    "02 Concepts/Math/Droite réelle achevée et limites infinies d'une suite.md",
+    "02 Concepts/Math/Suites extraites et théorème de Bolzano-Weierstrass.md",
+    "02 Concepts/Math/Convergence et opérations sur les limites finies d'une suite.md",
+    "02 Concepts/Math/Topologie élémentaire de R (Intérieur et voisinage).md",
+    "05 Ressources/PDF Cours/chapitre_8_suites_obsidian.md",
+    "01 Cours/Math/Les suites, Math 2026-12-02.md",
+    "05 Ressources/PDF Cours/chapitre_8_suites_obsidian.md.crdownload",
+    "Excalidraw/Drawing 2026-12-01 17.16.14.excalidraw.md",
     "05 Ressources/PDF Cours/ENER Schema-cours-TD.pdf",
-    "02 Concepts/Elen-Ener/Schéma et protection.md",
-    "Excalidraw/Drawing 2026-11-24 14.10.53.excalidraw.md",
-    "Untitled circuit.lecircuit",
-    "02 Concepts/Optique_géometrique/Miroir plan et miroir sphérique.md",
-    "05 Ressources/DS années précédentes/Physique S1/Optique Géométrique (TSE)/TD1 - Optique (TSE).pdf",
-    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE I-II-III.pdf",
-    "02 Concepts/Optique_géometrique/Lois de Snell-Descartes et réflexion totale.md",
-    "02 Concepts/Optique_géometrique/Modèle des ondes électromagnétiques et indice de réfraction.md",
-    "02 Concepts/Optique_géometrique/Dioptre sphérique, dioptre plan et vergence.md",
-    "01 Cours/Optique_géometrique/TD1, Optique_géometrique 2026-10-21.md",
-    "01 Cours/Info/Les types composés, Info 2026-11-23.md",
-    "Excalidraw/Drawing 2026-11-24 14.32.01.excalidraw.md",
-    "05 Ressources/PDF Cours/AOP Saturation.pdf",
-    "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-2.json",
-    "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-1.json",
-    "Circuit recovery/recovery-mwurv4h3-6t-4pukpb5-0.json",
-    "Circuit recovery",
+    "01 Cours/Elen-Ener/Suite des schémas, Elen-Ener 2026-11-30.md",
+    "Excalidraw/Drawing 2026-12-01 17.13.53.excalidraw.md",
+    "01 Cours/Elen-Ener/Untitled circuit.lecircuit",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123150613.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123143653.png",
     "05 Ressources/Pièces jointes collées/Pasted Image 20261103103703_583.png",

@@ -55,14 +55,14 @@ La distribution se fait à partir de quatre bornes :
 - Elles ont la même valeur efficace ![[ENER1 triphasé.pdf#page=2&rect=290,238,528,376|ENER1 triphasé, p.2]].
 
 > **Définition** : Un système triphasé est **équilibré** lorsque :: les trois tensions possèdent la même valeur efficace et qu'elles sont déphasées de $\frac{2\pi}{3}$ l'une par rapport à l'autre.
-<!--SR:!2026-12-01,11,270-->
+<!--SR:!2027-01-12,40,290-->
 
 ### B. Équations horaires pour $v_{1}, v_{2}, v_{3}$
 ?
 $$v_1(t) = V\sqrt{2}\sin(\omega t)$$
 $$v_2(t) = V\sqrt{2}\sin\left(\omega t - \frac{2\pi}{3}\right)$$
 $$v_3(t) = V\sqrt{2}\sin\left(\omega t - \frac{4\pi}{3}\right)$$
-<!--SR:!2026-12-02,3,170-->
+<!--SR:!2026-12-08,5,170-->
 
 ### C. Vecteurs de Fresnel associés
 On déduit des équations horaires les vecteurs suivants :

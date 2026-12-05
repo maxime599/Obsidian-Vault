@@ -79,7 +79,7 @@ L'assertion « $P$ si et seulement si $Q$ » est vraie si :: $P$ et $Q$ ont exac
 > - Forme disjonctive : $[P \implies Q] \iff$::$[\text{non}(P) \text{ ou } Q]$
 <!--SR:!2026-12-05,15,210-->
 > - Négation de l'implication : $\text{non}(P \implies Q) \iff$::$[P \text{ et } \text{non}(Q)]$
-<!--SR:!2026-11-30,18,270-->
+<!--SR:!2027-02-09,68,290-->
 > - Contraposée : $[P \implies Q] \iff$::$[\text{non}(Q) \implies \text{non}(P)]$
 <!--SR:!2026-12-10,63,310-->
 

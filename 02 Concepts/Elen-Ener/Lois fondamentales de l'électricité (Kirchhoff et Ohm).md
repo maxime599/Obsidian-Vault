@@ -66,7 +66,7 @@ Loi des nœuds
 > [!theorem] Principe
 > La somme algébrique des courants traversant un nœud est nulle. Les courants entrant dans le nœud sont comptés positivement ($+$) et les courants sortant sont comptés négativement ($-$) :
 > $$\sum I_{\text{entrants}} - \sum I_{\text{sortants}} = 0$$
-<!--SR:!2026-11-30,55,310-->
+<!--SR:!2027-07-27,236,330-->
 
 - *Exemple (au nœud $N_1$)* : $I_1 - I_2 - I_3 = 0 \iff I_1 = I_2 + I_3$
 

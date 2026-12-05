@@ -48,7 +48,7 @@ Dans ce chapitre, $\mathbb{K}$ désigne $\mathbb{R}$ ou $\mathbb{C}$.
 - $\mathbb{R}(X)$ : ::Ensemble des fractions rationnelles à coefficients dans $\mathbb{R}$.
 <!--SR:!2026-12-10,16,290-->
 - $\mathbb{C}(X)$ : ::Ensemble des fractions rationnelles à coefficients dans $\mathbb{C}$ (on a $\mathbb{R}(X) \subset \mathbb{C}(X)$).
-<!--SR:!2026-12-03,10,270-->
+<!--SR:!2027-01-09,37,290-->
 - **Injection des polynômes** : Tout polynôme $P(X)$ correspond à la fraction $\frac{P(X)}{1}$, ce qui permet d'écrire $\mathbb{K}[X] \subset \mathbb{K}(X)$.
 
 
@@ -59,7 +59,7 @@ Pour toute fraction rationnelle non nulle $F(X)$, il existe un unique couple de 
 - $D(X)$ est un polynôme unitaire (coefficient dominant égal à $1$).
 - $N(X)$ et $D(X)$ n'ont aucune racine complexe en commun.
 - $F(X) = \frac{N(X)}{D(X)}$.
-<!--SR:!2026-11-30,1,210-->
+<!--SR:!2026-12-05,2,210-->
 
 Ce quotient est appelé le **représentant irréductible** de $F(X)$. La fraction rationnelle nulle a pour représentant $\frac{0}{1}$.
 

@@ -51,30 +51,30 @@ if (cache && cache.headings) {
 On souhaite amener une tension par une voie OU par une autre voie OU....
 ?
 Pour cela, on utilise des NO passé en parallèles
-<!--SR:!2026-11-30,1,230-->
+<!--SR:!2026-12-06,3,250-->
 
 On souhaite amener une tension par une voie ET par une autre ET....
 ?
 -> Donc on utilise des NO en série
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-17,14,290-->
 
 On souhaite supprimer une tension par une voie OU une autre OU....
 ?
 -> NF en série
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-18,15,290-->
 
 On souhaite supprimer une tension par une voie ET une autre ET...
 ?
 -> NF en parallèles
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-17,14,290-->
 
 ### Exemple
 Si on veut ammener trois phases à un moteur
 ![[Drawing 2026-11-24 14.32.01.excalidraw]]
 Pour que le moteur continue à tourner quand on relache le bouton et s'arrête quand il n'y a plus de cournant, on utilise un :: <font color="#0070c0">Automaintient</font> qui dépend de K
-<!--SR:!2026-11-29,0,230-->
+<!--SR:!2026-12-06,3,250-->
 Pour pouvoir couper à tout moment les circuit, on utilise un :: <font color="#ff0000">NF</font>
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-19,16,290-->
 
 
 
@@ -82,10 +82,10 @@ Pour pouvoir couper à tout moment les circuit, on utilise un :: <font color="#f
 
 ![[Drawing 2026-11-24 14.45.19.excalidraw]]
 Pour proteger l'installation, on utilise u==n contact de précoupure Q== qui va couper le courant avant que l'on coupe le les fusibles (pour éviter d'avoir des éteincelle à ce niveau)
-<!--SR:!2026-11-29,0,230-->
+<!--SR:!2026-12-05,2,210-->
 
 Pour couper le circuit si le courant est anormalement grand, on utilise un :: relais thermique
-<!--SR:!2026-11-29,0,230-->
+<!--SR:!2026-12-05,2,230-->
 
 
 

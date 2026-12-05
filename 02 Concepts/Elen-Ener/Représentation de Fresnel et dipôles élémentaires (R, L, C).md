@@ -53,14 +53,14 @@ En prenant la tension $u$ comme origine des phases ($\vec{U}$ porté par l'axe d
 
 ### B. Condensateur parfait $C$
 - Déphasage : $\varphi = -\frac{\pi}{2}$ ($i$ est en ::avance de $\frac{\pi}{2}$ sur $u$).
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Régime sinusoïdal :
   - Instantané : $i(t) = C \cdot \frac{\text{d}u(t)}{\text{d}t}$
   - Efficaces : $U = \frac{1}{C\omega} I$
 
 ### C. Bobine purement inductive $L$
 - Déphasage : $\varphi = +\frac{\pi}{2}$ ($i$ est en:: retard de $\frac{\pi}{2}$ sur $u$).
-<!--SR:!2026-12-03,4,270-->
+<!--SR:!2026-12-18,15,290-->
 - Régime sinusoïdal :
   - Instantané : $u(t) = L \cdot \frac{\text{d}i(t)}{\text{d}t}$
   - Efficaces : $U = L\omega I$

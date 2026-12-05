@@ -99,7 +99,7 @@ WITH signal_selection SELECT
                      valeur_1 WHEN valeur_1_sel,
                      valeur_par_defaut WHEN OTHERS;
 ```
-<!--SR:!2026-11-30,10,270-->
+<!--SR:!2027-01-11,39,290-->
 
 
 ## 4. Gestion d'un Buffer Tri-State et Entrées/Sorties Bidirectionnelles

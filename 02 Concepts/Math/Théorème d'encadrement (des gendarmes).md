@@ -6,9 +6,11 @@ tags:
   - math
   - math/suite
   - math/theoreme
+  - math/limites
 MOC:
   - "[[MOC Suite]]"
   - "[[MOC Theoreme]]"
+  - "[[MOC Limites]]"
 date_creation: 2026-07-26
 ---
 

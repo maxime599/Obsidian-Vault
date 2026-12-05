@@ -62,7 +62,7 @@ L'expression temporelle de la tension est donnée par :
 - **Amplitude ($V_m$)** :: $$V_m = \frac{V_{\text{max}} - V_{\text{min}}}{2}$$
 <!--SR:!2027-01-10,51,270-->
 - **Tension efficace ($V_{\text{eff}}$)** : Tension continue équivalente fournissant les mêmes performances énergétiques dans un récepteur ::  $$V_{\text{eff}} = \frac{V_{\text{crête}}}{\sqrt{2}}$$
-<!--SR:!2026-12-01,56,310-->
+<!--SR:!2027-07-31,240,330-->
 
 *(Exemple : $V_{\text{eff}} = \frac{325}{\sqrt{2}} \approx 230\text{ V}$)*
 

@@ -44,7 +44,7 @@ Soit $P(X) = \sum_{k=0}^{+\infty} a_k X^k$. Son **polynôme dérivé** est défi
 
 - **Propriétés** : 
   - $P(X)$ est constant $\iff$::$P'(X) = 0$.
-<!--SR:!2026-12-01,7,270-->
+<!--SR:!2026-12-07,4,250-->
   - Linéarité, règle du produit, règle de la puissance et règle de la composée.
 - **Formule de Leibniz** (dérivée $n$-ième d'un produit) ::$$(PQ)^{(n)}(X) = \sum_{k=0}^{n} \binom{n}{k} P^{(k)}(X) Q^{(n-k)}(X)$$
 <!--SR:!2026-12-19,20,270-->

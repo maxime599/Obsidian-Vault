@@ -61,15 +61,15 @@ Un algorithme bien structuré se divise en deux parties principales :
   - `Ecrire(...)` ::: Affiche du texte ou la valeur d'une variable à l'écran.
 <!--SR:!2027-07-20,233,330!2026-12-08,63,310-->
   - `Lire(...)` ::: Interrompt l'exécution pour récupérer une valeur saisie par l'utilisateur.
-<!--SR:!2026-12-09,62,310!2026-12-02,57,310-->
+<!--SR:!2026-12-09,62,310!2027-08-06,246,330-->
 - **Affectation ($\leftarrow$)** ::: Attribue une valeur ou le résultat d'une expression à une variable
-<!--SR:!2026-11-30,55,310!2026-12-13,66,310-->
+<!--SR:!2027-07-28,237,330!2026-12-13,66,310-->
 (`variable <- expression`).
 - **Règles de typage et d'opérateurs** :
   - La compatibilité des types doit être respectée lors d'une affectation.
   - La division réelle `/` renvoie un nombre ==réel== (ex: `5 / 3`). On ne peut pas affecter directement son résultat à un entier.
   - Pour obtenir le quotient entier de deux nombres, on utilise l'opérateur ==`div` (ex: `a <- a div 3`).==
-<!--SR:!2026-12-03,58,310!2026-12-01,56,310-->
+<!--SR:!2027-08-08,248,330!2027-08-01,241,330-->
 
 
 ## 3. Syntaxe des fonctions

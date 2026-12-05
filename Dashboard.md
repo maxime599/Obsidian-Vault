@@ -20,8 +20,9 @@ WHERE !completed
 GROUP BY regexreplace(file.folder, ".*/", "")
 ```
 - [ ] ajouter les deux CM d'optique aux concepts
-- [ ] ajouter le CM de math aux concepts 
-- [x] réviser pour ENER
+- [ ] préparer l'oral pour l'anglais
+- [ ] réviser pour l'optique
+
 
 
 # Derniers concepts vus aujourd'hui

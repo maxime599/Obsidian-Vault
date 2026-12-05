@@ -58,7 +58,7 @@ Pour déterminer les éléments $E_{\text{th}}$ et $R_{\text{th}}$ du modèle é
 ?
 On **éteint toutes les sources autonomes** du circuit (les sources de tension sont remplacées par des fils / courts-circuits, et les sources de courant par des interrupteurs ouverts).
 $R_{\text{th}}$ correspond alors à la résistance équivalente vue entre les bornes $A$ et $B$ (ce que mesurerait un ohmmètre branché entre $A$ et $B$).
-<!--SR:!2026-12-01,56,310-->
+<!--SR:!2027-07-30,239,330-->
 
 ![[IMG_20260914_203011.jpg]]{transform="translate(-1.7%, -14.2%) rotate(0deg) scale(1)" aspect-ratio=531/398 width=531}
 ## Concepts liés

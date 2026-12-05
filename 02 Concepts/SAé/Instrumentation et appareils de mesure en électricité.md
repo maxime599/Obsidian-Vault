@@ -63,7 +63,7 @@ if (cache && cache.headings) {
 **Oscilloscope** :
 ??
 - Appareil de visualisation permettant d'observer l'évolution temporelle de $1$ ou $2$ signaux électriques simultanément.
-<!--SR:!2027-04-28,164,310!2026-12-02,57,310-->
+<!--SR:!2027-04-28,164,310!2027-08-04,244,330-->
 
 
 ## 3. Modes d'affichage et couplage (AC / DC)

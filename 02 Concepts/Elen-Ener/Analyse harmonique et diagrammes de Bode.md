@@ -63,9 +63,9 @@ De cette fonction de transfert, on extrait deux grandeurs fondamentales :
 1. **Le Gain en décibels ($G_{\text{dB}}$)** ::$$G_{\text{dB}}(\omega) = 20 \log_{10} |H(j\omega)| \quad (\text{en dB})$$
 <!--SR:!2027-01-18,69,270-->
 2. **La Phase (Déphasage $\varphi$)** ::$$\varphi(\omega) = \arg(H(j\omega)) \quad (\text{en rad ou en degrés})$$
-<!--SR:!2026-12-03,39,290-->
+<!--SR:!2027-05-10,158,310-->
 La fréquence de coupure :: $fc = \frac{1}{2 \pi \tau}$. il y aura des réactions différentes avant et après cette fréquence
-<!--SR:!2026-12-03,39,290-->
+<!--SR:!2027-05-09,157,310-->
 
 ## 3. Diagrammes de Bode
 
@@ -73,7 +73,7 @@ Les **diagrammes de Bode** sont constitués de deux tracés superposés représe
 ?
 - **Le diagramme de gain** : $G_{\text{dB}}$ en fonction de la fréquence/pulsation.
 - **Le diagramme de phase** : $\varphi$ en fonction de la fréquence/pulsation.
-<!--SR:!2026-12-02,38,290-->
+<!--SR:!2027-05-05,153,310-->
 
 ### Échelle logarithmique
 Les diagrammes sont tracés sur un papier **semi-logarithmique** :

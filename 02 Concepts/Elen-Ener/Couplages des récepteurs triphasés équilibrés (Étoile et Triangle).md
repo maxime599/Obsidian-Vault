@@ -53,11 +53,11 @@ Les impédances sont reliées en étoile.
 ### Pertes par effet Joule :
 ![[ENER1 triphasé.pdf#page=7&rect=126,669,464,782|ENER1 triphasé, p.7]]
   - Pour une phase en triphasé étoile : $P_{J1} =$::$r I^2$
-<!--SR:!2026-11-30,1,130-->
+<!--SR:!2026-12-05,2,150-->
   - Résistance vue entre deux bornes dans un triphasé étoile :: $R = 2r \implies r = \frac{R}{2}$
-<!--SR:!2026-12-03,11,270-->
+<!--SR:!2027-01-13,41,290-->
   - Pour le récepteur complet en triphasé étoile : $P_J =$::$3 P_{J1} = 3 r I^2 = \frac{3}{2} R I^2$
-<!--SR:!2026-12-02,10,270-->
+<!--SR:!2027-01-10,38,290-->
 
 
 ## 3. Couplage Triangle ($\Delta$)
@@ -74,9 +74,9 @@ $$i_1 = j_{12} - j_{31} \implies \vec{I}_1 = \vec{J}_{12} - \vec{J}_{31}$$
 ### Pertes par effet Joule :
 ![[ENER1 triphasé.pdf#page=8&rect=46,65,282,177|ENER1 triphasé, p.8]]
   - Résistance équivalente vue entre deux bornes en triphasé triangle :: $R = \frac{2r \cdot r}{2r + r} = \frac{2}{3} r \implies r = \frac{3}{2} R$
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2027-01-04,32,270-->
   - Pour le récepteur complet (triangle): $P_J =$::$3 P_{J1} = 3 r J^2 = 3 \left(\frac{3}{2} R\right) \left(\frac{I}{\sqrt{3}}\right)^2 = \frac{3}{2} R I^2$
-<!--SR:!2026-11-30,7,230-->
+<!--SR:!2026-12-06,3,230-->
 
 
 
