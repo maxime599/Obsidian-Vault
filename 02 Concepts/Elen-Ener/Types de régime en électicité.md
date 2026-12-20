@@ -43,14 +43,14 @@ Les 3 types de régimes :
 - **Régime sinusoïdal** : Tension périodique qui varie selon une fonction sinus.
   - *Exemple* : Réseau électrique domestique.
 - **Régime quelconque** : Tout signal ne répondant ni aux critères du régime continu ni à ceux du régime sinusoïdal.
-<!--SR:!2026-12-12,65,310-->
+<!--SR:!2027-09-17,279,330-->
 
 
 ## 2. Caractéristiques du régime sinusoïdal
 
 L'expression temporelle de la tension est donnée par :
 ==$$V(t) = V_{\text{crête}} \cdot \sin(\omega \cdot t)$$==
-<!--SR:!2026-12-10,32,270-->
+<!--SR:!2027-04-11,120,290-->
 
 
 
@@ -58,7 +58,7 @@ L'expression temporelle de la tension est donnée par :
 - **Valeur crête ($V_{\text{crête}}$ ou $V_{\text{max}}$)** :: Valeur maximale ou minimale atteinte par la courbe (ex. $325\text{ V}$ pour le réseau domestique en France).
 <!--SR:!2027-04-22,161,310-->
 - **Amplitude crête à crête ($V_{\text{pp}}$)** : Écart total entre le maximum et le minimum :: $$V_{\text{pp}} = V_{\text{max}} - V_{\text{min}}$$
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-09-13,275,330-->
 - **Amplitude ($V_m$)** :: $$V_m = \frac{V_{\text{max}} - V_{\text{min}}}{2}$$
 <!--SR:!2027-01-10,51,270-->
 - **Tension efficace ($V_{\text{eff}}$)** : Tension continue équivalente fournissant les mêmes performances énergétiques dans un récepteur ::  $$V_{\text{eff}} = \frac{V_{\text{crête}}}{\sqrt{2}}$$
@@ -70,11 +70,11 @@ L'expression temporelle de la tension est donnée par :
 - **Période ($T$)** :: Durée d'un motif élémentaire exprimée en secondes ($\text{s}$). Un cycle complet correspond à un tour du cercle trigonométrique ($2\pi\text{ rad}$).
 <!--SR:!2027-01-23,90,290-->
 - **Fréquence ($f$)** :: Nombre de motifs répétés en une seconde, exprimée en Hertz ($\text{Hz}$) :
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-08-30,266,330-->
   $$f = \frac{1}{T}$$
   *(En France, $f = 50\text{ Hz} \implies T = \frac{1}{50} = 0{,}02\text{ s}$)*
 - **Pulsation ($\omega$)** : Vitesse de rotation associée au cercle trigonométrique, en $\text{rad}\cdot\text{s}^{-1}$ ::  $$\omega = 2\pi \cdot f = \frac{2\pi}{T}$$
-<!--SR:!2026-12-05,60,310-->
+<!--SR:!2027-08-20,257,330-->
 
 > [!note] Addition de tensions sinusoïdales
 > La somme de deux tensions sinusoïdales s'effectue point par point au cours du temps. On ne peut pas sommer directement leurs amplitudes numériques sans prendre en compte leur déphasage.

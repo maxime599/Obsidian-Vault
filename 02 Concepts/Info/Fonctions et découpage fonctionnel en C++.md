@@ -66,7 +66,7 @@ MonProjet/
 └── main.cpp            <-- Programme principal
 
 ```
-<!--SR:!2026-12-17,58,310-->
+<!--SR:!2027-08-25,248,330-->
 
 ### A. Le fichier d'en-tête (`.h` ou `.hpp`)
 ?
@@ -86,7 +86,7 @@ double calculerMoyenne(double a, double b);
 ### B. Le fichier d'implémentation (`.cpp`)
 ?
 Il contient le code effectif des fonctions déclarées dans le fichier `.h`.
-<!--SR:!2026-12-19,60,310-->
+<!--SR:!2027-08-28,251,330-->
 
 ```cpp
 // mes_fonctions.cpp

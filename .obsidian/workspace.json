@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9624d6c807ac1b16",
+        "id": "9fa9c143f7a4e9af",
         "type": "tabs",
         "children": [
           {
-            "id": "5cd61f846ddf78bd",
+            "id": "09014962756dbced",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,35 +22,59 @@
             }
           },
           {
-            "id": "0c1ca2f97c18c7eb",
+            "id": "9c0c4bf391244d91",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Cours/Optique_géometrique/Chapitre 5 et 6, Optique_géometrique 2026-12-05.md",
+                "file": "05 Ressources/PDF Cours/chapitre_9_limites_et_continuité.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapitre 5 et 6, Optique_géometrique 2026-12-05"
+              "title": "chapitre_9_limites_et_continuité"
             }
           },
           {
-            "id": "7871a8b27756ce7b",
+            "id": "5b04b6a5426cd6cf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 Concepts/Optique_géometrique/Exemples d'instruments d'optique et physiologie de l'œil.md",
+                "file": "01 Cours/Math/Chapitre 9 limite et continuité, Math 2026-12-20.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Exemples d'instruments d'optique et physiologie de l'œil"
+              "title": "Chapitre 9 limite et continuité, Math 2026-12-20"
+            }
+          },
+          {
+            "id": "ee9724388be97091",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Concepts/Math/Théorème de la limite monotone et continuité des fonctions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Théorème de la limite monotone et continuité des fonctions"
+            }
+          },
+          {
+            "id": "c9fcee00e8e37474",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -62,7 +86,7 @@
       {
         "id": "289ebf2b2dde5655",
         "type": "tabs",
-        "dimension": 73.36734693877551,
+        "dimension": 68.65168539325842,
         "children": [
           {
             "id": "a3835c23a2cd8cab",
@@ -85,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "adhérence",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -115,19 +139,19 @@
             "state": {
               "type": "group-tabs-history-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "group-tabs-history-view"
+              "icon": "history",
+              "title": "Recent tab groups"
             }
           }
         ]
       },
       {
-        "id": "d175928143d7d339",
+        "id": "ad400bd18cbeb4cd",
         "type": "tabs",
-        "dimension": 26.632653061224488,
+        "dimension": 31.348314606741575,
         "children": [
           {
-            "id": "09014962756dbced",
+            "id": "ddcae212c8ab92f9",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -140,7 +164,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "94f8b3aa2bee7d17",
@@ -156,7 +181,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Dashboard.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -170,8 +194,8 @@
             "state": {
               "type": "copilot-chat-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "copilot-chat-view"
+              "icon": "message-square",
+              "title": "Copilot (Quick Chat)"
             }
           },
           {
@@ -180,7 +204,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01 Cours/Elen1/CM, Elen1 2026-09-21.md",
+                "file": "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE VI.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +223,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "06 Templates/Concepts.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -273,8 +296,8 @@
             "state": {
               "type": "code-space-outline",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "code-space-outline"
+              "icon": "code",
+              "title": "Code outline"
             }
           },
           {
@@ -283,8 +306,8 @@
             "state": {
               "type": "code-execute-manage-executors",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "code-execute-manage-executors"
+              "icon": "command-glyph",
+              "title": "Execution Runtimes"
             }
           },
           {
@@ -303,8 +326,8 @@
             "state": {
               "type": "copilot-agent-chat-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "copilot-agent-chat-view"
+              "icon": "copilot-agent",
+              "title": "Copilot Agent"
             }
           },
           {
@@ -313,8 +336,8 @@
             "state": {
               "type": "gemini-agent-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "gemini-agent-view"
+              "icon": "sparkles",
+              "title": "Mode Agent"
             }
           },
           {
@@ -333,8 +356,8 @@
             "state": {
               "type": "github-copilot-chat-view",
               "state": {},
-              "icon": "bot-message-square",
-              "title": "Copilot Chat"
+              "icon": "lucide-ghost",
+              "title": "github-copilot-chat-view"
             }
           }
         ],
@@ -346,12 +369,11 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "canvas:Créer un nouveau canvas": false,
-      "switcher:Ouvrir le sélecteur rapide": false,
-      "graph:Ouvrir la vue graphique": false,
-      "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
+      "graph:Ouvrir la vue graphique": false,
+      "switcher:Ouvrir le sélecteur rapide": false,
       "bases:Créer une nouvelle base": false,
+      "canvas:Créer un nouveau canvas": false,
       "templater-obsidian:Templater": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "3d-graph:3D Graph": false,
@@ -370,48 +392,50 @@
       "obsidian-spaced-repetition:Apprendre les flashcards": false,
       "code-space:Open code space dashboard": false,
       "gemini-scribe:Gemini Scribe : Mode agent": false,
-      "group-tabs:Recent tab groups": false,
-      "logic-electric-circuit-builder:New circuit": false
+      "logic-electric-circuit-builder:New circuit": false,
+      "templates:Insérer le modèle": false,
+      "group-tabs:Recent tab groups": false
     }
   },
   "active": "aeb8dcd12e8ef37d",
   "lastOpenFiles": [
-    "02 Concepts/Optique_géometrique/Instruments d'optique (Puissance et grossissement).md",
-    "02 Concepts/Optique_géometrique/Exemples d'instruments d'optique et physiologie de l'œil.md",
-    "02 Concepts/Optique_géometrique/Systèmes centrés et formule de Gullstrand.md",
-    "02 Concepts/Optique_géometrique/Lentilles convergentes, divergentes et grandissement transversal.md",
-    "02 Concepts/Optique_géometrique/Lentilles minces et relations de conjugaison.md",
-    "01 Cours/Optique_géometrique/Chapitre 5 et 6, Optique_géometrique 2026-12-05.md",
+    "02 Concepts/Math/Caractérisation séquentielle, opérations et comparaisons de limites.md",
+    "02 Concepts/Math/Asymptotes d'une courbe représentative.md",
+    "02 Concepts/Math/Limites de fonctions et asymptotes.md",
+    "02 Concepts/Math/Adhérence, limites de fonctions et limites latérales.md",
+    "02 Concepts/Math/Théorème de la limite monotone et continuité des fonctions.md",
+    "02 Concepts/Math/Limites et continuité des fonctions à valeurs complexes.md",
+    "02 Concepts/Math/Propriétés globales des fonctions continues et théorème de la bijection.md",
+    "Dashboard.md",
+    "05 Ressources/PDF Cours/chapitre_9_limites_et_continuité.md",
+    "01 Cours/Math/Chapitre 9 limite et continuité, Math 2026-12-20.md",
+    "06 Templates/Sommaire cliquable.md",
+    "02 Concepts/Math/Limite d'une suite.md",
+    "01 Cours/Math/Les suites, Math 2026-12-02.md",
+    "05 Ressources/PDF Cours/chapitre_9_limites_et_continuit.md.crdownload",
+    "05 Ressources/PDF Cours/Maths chapitre 9 limite.pdf",
+    "05 Ressources/PDF Cours/Maths chapitre 9 limite.pdf.crdownload",
+    "02 Concepts/Math/Suites géométriques, séries et loi géométrique.md",
+    "02 Concepts/Elen-Ener/Le moteur asynchrone.md",
+    "02 Concepts/Info/Syntaxe et structure de base en C - C++.md",
+    "02 Concepts/Info/Syntaxe et structure en algorithmique.md",
+    "02 Concepts/Elen-Ener/Schéma et protection.md",
+    "02 Concepts/Optique_géometrique/Cadre et modèle du rayon en optique géométrique.md",
+    "01 Cours/Optique_géometrique/Suite trois premiers chapitres + chapitre 4, Optique_géometrique 2026-10-16.md",
+    "05 Ressources/DS années précédentes/Mathématiques S1/TD1 - Cours - Maths.pdf",
+    "05 Ressources/DS années précédentes/Mathématiques S1/2026 - TD1 - Khôlles - Maths.pdf",
+    "05 Ressources/DS années précédentes/Mathématiques S2/2026 - Khôlles5 - 30 - Maths.pdf",
+    "05 Ressources/DS années précédentes/Mathématiques S2/Doc1 - Maths.pdf",
     "05 Ressources/DS années précédentes/Physique S1/Optique Géométrique (TSE)/2026 - DS2 - Optique (TSE).pdf",
     "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE VI.pdf",
-    "02 Concepts/Thermodynamique/Statique des fluides et poussée d'Archimède.md",
-    "05 Ressources/PDF Cours/chapitre_v_les_lentilles_minces.md",
-    "05 Ressources/PDF Cours/chapitre_vi_association_d_l_ments_optiques.md",
-    "05 Ressources/PDF Cours/chapitre_vi_association_d_l_ments_optiques.md.crdownload",
-    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE VI.pdf.crdownload",
-    "Dashboard.md",
-    "05 Ressources/PDF Cours/chapitre_v_les_lentilles_minces.md.crdownload",
-    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE V.pdf",
-    "05 Ressources/PDF Cours/OPTIQUE GEOMETRIQUE V.pdf.crdownload",
-    "05 Ressources/Méthode lettre de motivation, annalyse et communication.md",
-    "02 Concepts/Math/Théorèmes de comparaison et d'encadrement pour les fonctions.md",
-    "02 Concepts/Math/Suites géométriques, séries et loi géométrique.md",
-    "02 Concepts/Math/Majorants, minorants et bornes supérieure et inférieure dans R.md",
-    "02 Concepts/Math/Théorème de comparaison pour les suites.md",
-    "02 Concepts/Math/Théorème d'encadrement (des gendarmes).md",
-    "02 Concepts/Math/Suites monotones, adjacentes et suites complexes.md",
-    "02 Concepts/Math/Droite réelle achevée et limites infinies d'une suite.md",
-    "02 Concepts/Math/Suites extraites et théorème de Bolzano-Weierstrass.md",
-    "02 Concepts/Math/Convergence et opérations sur les limites finies d'une suite.md",
+    "07 MOC/Concepts/Math/MOC Fonction.md",
     "02 Concepts/Math/Topologie élémentaire de R (Intérieur et voisinage).md",
-    "05 Ressources/PDF Cours/chapitre_8_suites_obsidian.md",
-    "01 Cours/Math/Les suites, Math 2026-12-02.md",
-    "05 Ressources/PDF Cours/chapitre_8_suites_obsidian.md.crdownload",
-    "Excalidraw/Drawing 2026-12-01 17.16.14.excalidraw.md",
-    "05 Ressources/PDF Cours/ENER Schema-cours-TD.pdf",
-    "01 Cours/Elen-Ener/Suite des schémas, Elen-Ener 2026-11-30.md",
-    "Excalidraw/Drawing 2026-12-01 17.13.53.excalidraw.md",
-    "01 Cours/Elen-Ener/Untitled circuit.lecircuit",
+    "05 Ressources/PDF Cours/Math chapitre_7_fractions_rationnelles.md",
+    "05 Ressources/PDF Cours/Math chapitre6.pdf",
+    "02 Concepts/Elen-Ener/Couplages des récepteurs triphasés équilibrés (Étoile et Triangle).md",
+    "02 Concepts/Elen-Ener/Puissances en régime triphasé et relèvement du facteur de puissance.md",
+    "02 Concepts/Elen-Ener/Puissances en régime sinusoïdal et Théorème de Boucherot.md",
+    "05 Ressources/Pièces jointes collées/Pasted image 20261208135341.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123150613.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261123143653.png",
     "05 Ressources/Pièces jointes collées/Pasted Image 20261103103703_583.png",
@@ -421,7 +445,6 @@
     "05 Ressources/Pièces jointes collées/Pasted Image 20261020084929_213.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261018111459.png",
     "05 Ressources/Pièces jointes collées/Pasted image 20261018111455.png",
-    "05 Ressources/Pièces jointes collées/Pasted Image 20261013114104_300.png",
     "Sans titre.canvas"
   ]
 }

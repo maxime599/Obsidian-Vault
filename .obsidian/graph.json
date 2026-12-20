@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "path:\"02 Concepts/Math\"  ",
@@ -154,10 +154,10 @@
   "nodeSizeMultiplier": 1.04795425257732,
   "lineSizeMultiplier": 0.987967139175258,
   "collapse-forces": false,
-  "centerStrength": 0.382826655929132,
+  "centerStrength": 0.461552578454762,
   "repelStrength": 10.1511603150947,
   "linkStrength": 0.848399436279444,
   "linkDistance": 30,
-  "scale": 0.19450022690615798,
+  "scale": 0.05562930848193377,
   "close": true
 }

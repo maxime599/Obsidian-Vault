@@ -62,7 +62,7 @@ La distribution se fait à partir de quatre bornes :
 $$v_1(t) = V\sqrt{2}\sin(\omega t)$$
 $$v_2(t) = V\sqrt{2}\sin\left(\omega t - \frac{2\pi}{3}\right)$$
 $$v_3(t) = V\sqrt{2}\sin\left(\omega t - \frac{4\pi}{3}\right)$$
-<!--SR:!2026-12-08,5,170-->
+<!--SR:!2026-12-25,13,190-->
 
 ### C. Vecteurs de Fresnel associés
 On déduit des équations horaires les vecteurs suivants :
@@ -70,9 +70,9 @@ $$\vec{V}_1 \begin{pmatrix} V \\ 0 \end{pmatrix} ; \quad \vec{V}_2 \begin{pmatri
 ![[ENER1 triphasé.pdf#page=3&rect=290,621,555,742|ENER1 triphasé, p.3]]
 Le système est **équilibré direct** :
 - Système **Équilibré** car la construction de Fresnel montre que :: $\vec{V}_1 + \vec{V}_2 + \vec{V}_3 = \vec{0} \implies v_1 + v_2 + v_3 = 0$.
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-13,63,310-->
 - Système **Direct** car :: un observateur immobile verrait les vecteurs défiler devant lui dans l'ordre $1, 2, 3$.
-<!--SR:!2026-12-15,16,290-->
+<!--SR:!2027-02-17,63,310-->
 
 
 ## 3. Étude des tensions composées
@@ -83,7 +83,7 @@ Les tensions composées ont la même fréquence que les tensions simples  : (cal
 $$u_{12} = v_1 - v_2 \implies \vec{U}_{12} = \vec{V}_1 - \vec{V}_2$$
 $$u_{23} = v_2 - v_3 \implies \vec{U}_{23} = \vec{V}_2 - \vec{V}_3$$
 $$u_{31} = v_3 - v_1 \implies \vec{U}_{31} = \vec{V}_3 - \vec{V}_1$$
-<!--SR:!2026-12-07,15,290-->
+<!--SR:!2027-02-06,61,310-->
 
 ### B. Vecteurs de Fresnel associés et équations horaires
 ![[ENER1 triphasé.pdf#page=3&rect=189,124,538,286|ENER1 triphasé, p.3]]Coordonées des vecteurs $U_{ij}$ : $$\vec{U}_{12} \begin{pmatrix} U \\ \frac{\pi}{6} \end{pmatrix} ; \quad \vec{U}_{23} \begin{pmatrix} U \\ -\frac{3\pi}{6} \end{pmatrix} ; \quad \vec{U}_{31} \begin{pmatrix} U \\ -\frac{7\pi}{6} \end{pmatrix}$$
@@ -101,7 +101,7 @@ $$u_{31}(t) = U\sqrt{2}\sin\left(\omega t - \frac{7\pi}{6}\right)$$
 ![[ENER1 triphasé.pdf#page=4&rect=306,430,556,520|ENER1 triphasé, p.4]] Relation fondamentale entre $U$ et $V$ : $$U = 2V\cos(30^\circ) = 2V\frac{\sqrt{3}}{2}$$
 $$\boxed{U = V\sqrt{3}}$$
 *Cette relation est toujours vraie quelle que soit la charge.*
-<!--SR:!2026-12-05,6,230-->
+<!--SR:!2026-12-26,20,250-->
 
 
 ## Concepts liés

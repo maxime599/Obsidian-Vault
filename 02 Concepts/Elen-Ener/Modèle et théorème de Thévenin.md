@@ -52,7 +52,7 @@ Pour déterminer les éléments $E_{\text{th}}$ et $R_{\text{th}}$ du modèle é
 1. **Détermination de $E_{\text{th}}$ (Tension de Thévenin)**
 ?
    On effectue une mesure ou un calcul de la **tension à vide** entre les bornes $A$ et $B$ du dipôle (lorsque aucun courant ne sort des bornes).   $$E_{\text{th}} = U_{AB \text{ à vide}}$$
-<!--SR:!2026-12-08,63,310-->
+<!--SR:!2027-09-08,270,330-->
 
 2. **Détermination de $R_{\text{th}}$ (Résistance de Thévenin)** :
 ?

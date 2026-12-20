@@ -41,12 +41,12 @@ if (cache && cache.headings) {
 
 ## 2. La Puissance ($P$)
 
-Utilisée pour les instruments d'observation d'objets rapprochés :
-$$P = \frac{\theta'}{\overline{AB}}$$
+Utilisée pour les instruments d'observation d'objets rapprochés (calcul de la puissance)::$$P = \frac{\theta'}{\overline{AB}}$$
+<!--SR:!2026-12-15,3,230-->
 *(avec $\theta'$ l'angle apparent de l'image à travers l'instrument et $\overline{AB}$ la taille de l'objet).*
 
-- **Puissance intrinsèque ($P_i$) :** Valeur obtenue pour une observation à l'infini ou œil au foyer :
-  $$P_i = -\frac{1}{f'}$$
+- **Puissance intrinsèque ($P_i$) :** Valeur obtenue pour une observation à l'infini ou œil au foyer ::$$P_i = -\frac{1}{f'}$$
+<!--SR:!2026-12-14,1,150-->
 
 
 ## 3. Le Grossissement ($G$)
@@ -55,16 +55,16 @@ Utilisé pour les instruments d'observation d'objets situés à l'infini :
 $$G = \frac{\theta'}{\theta}$$
 *(avec $\theta'$ l'angle sous lequel est vue l'image à travers l'instrument et $\theta$ l'angle à l'œil nu).*
 
-- **Grossissement intrinsèque ($G_i$) en configuration afocale :**
-  $$G_i = -\frac{f'_1}{f'_2}$$
+- **Grossissement intrinsèque ($G_i$) en configuration afocale :**::$$G_i = -\frac{f'_1}{f'_2}$$
+<!--SR:!2026-12-15,2,190-->
 
 
 ## 4. Relation entre grossissement et puissance
 
 En considérant la distance d'observation directe $D$ de l'objet à l'œil ($\theta = \frac{\overline{AB}}{D}$) :
 $$G = D \cdot P$$
-- **Grossissement commercial ($G_c$) :** Défini pour une observation à la distance minimale de vision distincte ($D = -0,25\text{ m} = -\frac{1}{4}\text{ m}$) :
-  $$G_c = \frac{1}{4f'} = -\frac{P_i}{4}$$
+- **Grossissement commercial ($G_c$) :** Défini pour une observation à la distance minimale de vision distincte ($D = -0,25\text{ m} = -\frac{1}{4}\text{ m}$) ::$$G_c = \frac{1}{4f'} = -\frac{P_i}{4}$$
+<!--SR:!2026-12-15,3,250-->
 
 
 ## Concepts liés

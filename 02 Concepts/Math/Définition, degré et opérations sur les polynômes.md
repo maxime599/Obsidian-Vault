@@ -48,7 +48,7 @@ if (cache && cache.headings) {
 ## 2. Degré d'un polynôme
 
 Pour un polynôme non nul, son **degré** $\deg(P)$ est :: le plus grand indice $n$ tel que $a_n \neq 0$.
-<!--SR:!2026-12-18,28,270-->
+<!--SR:!2027-04-05,106,290-->
 - **Polynôme nul** : Par convention, $\deg(0) =$::$-\infty$.
 <!--SR:!2027-01-20,58,310-->
 - **Polynômes constants** : Degré inférieur ou égal à $0$.

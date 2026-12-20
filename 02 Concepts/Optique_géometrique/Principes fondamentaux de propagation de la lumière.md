@@ -41,7 +41,7 @@ Un milieu matériel de propagation se caractérise par ses propriétés physique
 - **Homogène** : possède les mêmes propriétés en tout point.
 - **Isotrope** : ses propriétés sont indépendantes de la direction de propagation.
 - **Transparent** : laisse passer la lumière (par opposition aux milieux opaques ou absorbants).
-<!--SR:!2026-12-05,33,270-->
+<!--SR:!2027-04-09,124,290-->
 
 
 ## 2. Principe de propagation rectiligne et milieux inhomogènes

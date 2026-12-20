@@ -57,7 +57,7 @@ Soient $A$ et $B$ deux parties d'un même ensemble $E$ :
 - **Réunion** : $\mathbb{1}_{A \cup B} =$ ==$\mathbb{1}_A + \mathbb{1}_B - \mathbb{1}_A \times \mathbb{1}_B$==
 - **Réunion disjointe** ($A \cap B = \emptyset$) : $\mathbb{1}_{A \cup B}$ = ==$\mathbb{1}_A + \mathbb{1}_B$==
 - **Complémentaire** : $\mathbb{1}_{\bar{A}}$ = ==$1 - \mathbb{1}_A$==
-<!--SR:!2026-12-10,63,310!2026-12-09,62,310!2026-12-09,62,310!2026-12-14,67,310-->
+<!--SR:!2027-09-09,271,330!2027-09-05,267,330!2027-09-03,265,330!2027-09-30,288,330-->
 
 
 ## Concepts liés

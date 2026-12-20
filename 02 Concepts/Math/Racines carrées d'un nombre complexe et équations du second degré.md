@@ -66,7 +66,7 @@ $z^2 = x^2 - y^2+2xyj  =A$
    - $(1) + (2) \implies 2x^2 = a + \sqrt{a^2 + b^2} \implies x = \pm \sqrt{\frac{a + \sqrt{a^2 + b^2}}{2}}$
    - $(2) - (1) \implies 2y^2 = \sqrt{a^2 + b^2} - a \implies y = \pm \sqrt{\frac{\sqrt{a^2 + b^2} - a}{2}}$
    - L'équation $(3)$ détermine si $x$ et $y$ sont de même signe ($b > 0$) ou de signes contraires ($b < 0$).
-<!--SR:!2026-12-18,59,310-->
+<!--SR:!2027-08-27,250,330-->
 
 
 

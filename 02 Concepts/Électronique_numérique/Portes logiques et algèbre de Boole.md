@@ -63,21 +63,21 @@ La sortie recopie exactement l'état de l'entrée.
 ### Fonction NOT (Inverseur / NON)
 La sortie prend l'état complémentaire (inverse) de l'entrée.
 - **Équation** porte NOT ::: $s = \bar{a}$
-<!--SR:!2027-07-25,234,330!2026-12-10,63,310-->
+<!--SR:!2027-07-25,234,330!2027-09-10,272,330-->
 - **Table de vérité** porte NOT :
 ??
 | $a$ | $s$ |
 | :-: | :-: |
 |  0  |  1  |
 |  1  |  0  |
-<!--SR:!2027-08-02,242,330!2026-12-07,62,310-->
+<!--SR:!2027-08-02,242,330!2027-08-31,267,330-->
 
 | $a$ | $s$ |
 | :-: | :-: |
 |  0  |  1  |
 |  1  |  0  |
 Symbole porte not ::: ![[Pasted image 20260901152027.png|153]]
-<!--SR:!2026-12-04,59,310!2026-12-06,61,310-->
+<!--SR:!2027-08-13,250,330!2027-08-27,264,330-->
 
 
 ---
@@ -85,7 +85,7 @@ Symbole porte not ::: ![[Pasted image 20260901152027.png|153]]
 ### Fonction AND (Conjonction / ET)
 La sortie est vraie ($1$) si et seulement si **toutes** les entrées sont vraies ($1$).
 - **Équation** porte AND ::: $s = a \cdot b$
-<!--SR:!2026-12-05,60,310!2027-07-30,239,330-->
+<!--SR:!2027-08-18,255,330!2027-07-30,239,330-->
 - **Table de vérité** porte AND :
 ??
 | $a$ | $b$ | $s$ |
@@ -94,7 +94,7 @@ La sortie est vraie ($1$) si et seulement si **toutes** les entrées sont vraies
 |  0  |  1  |  0  |
 |  1  |  0  |  0  |
 |  1  |  1  |  1  |
-<!--SR:!2026-12-08,61,310!2027-07-31,240,330-->
+<!--SR:!2027-09-01,263,330!2027-07-31,240,330-->
 
 | $a$ | $b$ | $s$ |
 | :-: | :-: | :-: |
@@ -104,7 +104,7 @@ La sortie est vraie ($1$) si et seulement si **toutes** les entrées sont vraies
 |  1  |  1  |  1  |
 
 Symbole porte AND ::: ![[Pasted image 20260901152755.png|170]]
-<!--SR:!2026-12-04,59,310!2027-07-24,233,330-->
+<!--SR:!2027-08-17,254,330!2027-07-24,233,330-->
 
 Chronogramme (voir fascicule)
 
@@ -122,7 +122,7 @@ La sortie est vraie ($1$) si au moins une des entrées est vraie ($1$).
 |  0  |  1  |  1  |
 |  1  |  0  |  1  |
 |  1  |  1  |  1  |
-<!--SR:!2026-12-05,60,310!2027-08-03,243,330-->
+<!--SR:!2027-08-20,257,330!2027-08-03,243,330-->
 
 | $a$ | $b$ | $s$ |
 | :-: | :-: | :-: |
@@ -136,7 +136,7 @@ La sortie est vraie ($1$) si au moins une des entrées est vraie ($1$).
 ### Fonction XOR (Disjonction exclusive / OU Exclusif)
 La sortie est vraie ($1$) si et seulement si les deux entrées ont des états logiques différents.
 - **Équation** porte XOR ::: $s = a \oplus b$
-<!--SR:!2027-02-12,106,290!2026-12-11,64,310-->
+<!--SR:!2027-02-12,106,290!2027-09-14,276,330-->
 - **Table de vérité** porte XOR :
 ??
 | $a$ | $b$ | $s$ |
@@ -145,7 +145,7 @@ La sortie est vraie ($1$) si et seulement si les deux entrées ont des états lo
 |  0  |  1  |  1  |
 |  1  |  0  |  1  |
 |  1  |  1  |  0  |
-<!--SR:!2026-12-08,63,310!2026-12-08,63,310-->
+<!--SR:!2027-09-11,273,330!2027-09-08,270,330-->
 
 | $a$ | $b$ | $s$ |
 | :-: | :-: | :-: |
@@ -158,7 +158,7 @@ La sortie est vraie ($1$) si et seulement si les deux entrées ont des états lo
 
 La sortie est fausse (0) si et seulement si toutes les entrées sont vraies (1). Elle correspond à l'inverse de la fonction ET.
 - Équation porte NAND ::: $s = \overline{a \cdot b}$
-<!--SR:!2027-07-23,232,330!2026-12-05,60,310-->
+<!--SR:!2027-07-23,232,330!2027-08-22,259,330-->
 - Table de vérité porte NAND:
 ??
 | **a** | **b** | **s** |
@@ -167,7 +167,7 @@ La sortie est fausse (0) si et seulement si toutes les entrées sont vraies (1).
 | 0     | 1     | 1     |
 | 1     | 0     | 1     |
 | 1     | 1     | 0     |
-<!--SR:!2026-12-08,61,310!2026-12-13,66,310-->
+<!--SR:!2027-08-30,261,330!2027-09-21,282,330-->
 
 | **a** | **b** | **s** |
 | ----- | ----- | ----- |
@@ -177,14 +177,14 @@ La sortie est fausse (0) si et seulement si toutes les entrées sont vraies (1).
 | 1     | 1     | 0     |
 
 Cette fonction est appelée ==universelle== car elle permet de créer toutes les autres à partir de celle ci
-<!--SR:!2026-12-08,63,310-->
+<!--SR:!2027-09-05,267,330-->
 
 
 ### Fonction NOR (NON-OU)
 
 La sortie est vraie (1) si et seulement si toutes les entrées sont fausses (0). Elle correspond à l'inverse de la fonction OU.
 - Équation porte NOR ::: $s = \overline{a \lor b}$
-<!--SR:!2026-12-06,61,310!2027-07-17,230,330-->
+<!--SR:!2027-08-26,263,330!2027-07-17,230,330-->
 - Table de vérité porte NOR:
 ??
 | **a** | **b** | **s** |
@@ -193,7 +193,7 @@ La sortie est vraie (1) si et seulement si toutes les entrées sont fausses (0).
 | 0     | 1     | 0     |
 | 1     | 0     | 0     |
 | 1     | 1     | 0     |
-<!--SR:!2026-12-08,61,310!2026-12-12,65,310-->
+<!--SR:!2027-08-29,260,330!2027-09-21,283,330-->
 
 | **a** | **b** | **s** |
 | ----- | ----- | ----- |
@@ -215,7 +215,7 @@ La sortie est vraie (1) si et seulement si les deux entrées ont le même état 
 | 0     | 1     | 0     |
 | 1     | 0     | 0     |
 | 1     | 1     | 1     |
-<!--SR:!2026-12-14,67,310!2026-12-04,59,310-->
+<!--SR:!2027-10-05,293,330!2027-08-16,253,330-->
 
 | **a** | **b** | **s** |
 | ----- | ----- | ----- |

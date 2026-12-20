@@ -1,4 +1,5 @@
 
+........................................................
 # :FarCalendarDays:Cours du jour :
 
 ```dataview
@@ -19,9 +20,13 @@ FROM "01 Cours"
 WHERE !completed
 GROUP BY regexreplace(file.folder, ".*/", "")
 ```
-- [ ] ajouter les deux CM d'optique aux concepts
-- [ ] préparer l'oral pour l'anglais
-- [ ] réviser pour l'optique
+
+- [ ] ajouter la chapitre 9 de math
+- [ ] réviser pour ENER
+- [ ] réviser pour Info
+- [ ] réviser pour AUTO
+- [ ] réviser pour les maths
+- [ ] réviser pour l'anglais
 
 
 

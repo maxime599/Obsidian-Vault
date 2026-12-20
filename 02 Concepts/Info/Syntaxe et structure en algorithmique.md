@@ -47,23 +47,23 @@ Un algorithme bien structuré se divise en deux parties principales :
 <!--SR:!2027-04-21,160,310-->
 
   - **Constante** : Valeur ==fixe== définie dès le début (ex: `TAUX : ==constante réelle := 6.55957`==).
-<!--SR:!2026-12-12,65,310!2026-12-08,61,310-->
+<!--SR:!2027-09-20,282,330!2027-08-31,262,330-->
   
   - **Variable** : Espace mémoire identifié par un nom dont la valeur peut évoluer (ex: `frcs, eur : 2 réels`).
   
 - **Le Corps de l'algorithme** : Encadré par les mots-clés ==`Début` et `Fin`==, il contient ==la suite logique d'instructions à exécuter==.
-<!--SR:!2026-12-07,62,310!2027-05-02,168,310-->
+<!--SR:!2027-08-29,265,330!2027-05-02,168,310-->
 
 
 ## 2. Instructions fondamentales et typage
 
 - **Entrées / Sorties** :
   - `Ecrire(...)` ::: Affiche du texte ou la valeur d'une variable à l'écran.
-<!--SR:!2027-07-20,233,330!2026-12-08,63,310-->
+<!--SR:!2027-07-20,233,330!2027-09-06,268,330-->
   - `Lire(...)` ::: Interrompt l'exécution pour récupérer une valeur saisie par l'utilisateur.
-<!--SR:!2026-12-09,62,310!2027-08-06,246,330-->
+<!--SR:!2027-09-03,265,330!2027-08-06,246,330-->
 - **Affectation ($\leftarrow$)** ::: Attribue une valeur ou le résultat d'une expression à une variable
-<!--SR:!2027-07-28,237,330!2026-12-13,66,310-->
+<!--SR:!2027-07-28,237,330!2027-09-28,289,330-->
 (`variable <- expression`).
 - **Règles de typage et d'opérateurs** :
   - La compatibilité des types doit être respectée lors d'une affectation.
@@ -113,7 +113,7 @@ Fin
 
 #### Découpe fonctionnel simple
 Découpage dans lequel on ==ne met pas dans des fonctions les fonctions de bases Écrire et Lire==
-<!--SR:!2026-12-05,60,310-->
+<!--SR:!2027-08-21,258,330-->
 
 
 ## 4. Syntaxes des blocs de condition :
@@ -163,17 +163,17 @@ Début
 - Exemple de déclaration d'un tableau en algo :: `ex_tableau : tableau de 3 entiers := {1, 2, 3}`
 <!--SR:!2027-01-09,41,290-->
 - Accès à un élément d'un tableau en algo:: `ex_tableau[1]` (pour cibler l'indice 1)
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-02-08,64,310-->
 
 **Copie de tableaux**
 - L'affectation directe `tab2 \leftarrow tab1` est impossible, car `tab1` et `tab2` désignent des tableaux et non des variables simples.
 - La copie d'un tableau nécessite obligatoirement ==le parcours des éléments via une boucle pour les copier case par case.==
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2027-02-03,59,310-->
 
 **Passage aux fonctions**
 - Une fonction ne réalise jamais de copie d'un tableau : elle transmet uniquement son adresse.
 - Modifier un tableau en paramètre dans une fonction modifie ==donc directement le tableau original.==
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2027-02-05,61,310-->
 
 **Les chaines de caractère**
 - Une chaine de caractère peut être définie par un tableau de caractère + la caractère FCH

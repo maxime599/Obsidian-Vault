@@ -55,14 +55,14 @@ if (cache && cache.headings) {
   - Le rayon issu de $B$ passant par $C$ se réfléchit sur lui-même (non dévié).
   - Le rayon issu de $B$ passant par $F$ se réfléchit parallèlement à l'axe.
 - **Grandissement transversal** (Miroir sphérique)::$$\gamma = -\frac{\overline{SA'}}{\overline{SA}}$$
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-14,2,230-->
 
 
 ## 2. Miroir plan
 
 Le rayon de courbure d'un miroir plan est infini ($\overline{SC} = \infty$) :
 La relation de conjugaison devient alors (miroir plan)::$$\frac{1}{\overline{SA}} + \frac{1}{\overline{SA'}} = 0 \implies \overline{SA} = -\overline{SA'}$$
-<!--SR:!2026-12-13,14,290-->
+<!--SR:!2027-01-23,41,290-->
 
 - $A$ et $A'$ sont **symétriques** par rapport au miroir.
 - **Grandissement transversal :** $\gamma = 1$.

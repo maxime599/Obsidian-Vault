@@ -46,7 +46,7 @@ dv.paragraph(`**Précédent :** ${getCleanLink(prev)} | **Suivant :** ${getClean
 ![[Pasted image 20261123143653.png]]
 ![[Drawing 2026-11-23 14.37.14.excalidraw]]
 **1.**
-$R=r//(r+r)= \frac{2}{2}r$
+$R=r//(r+r)= \frac{2}{3}r$
 $\implies r=\frac{3}{2}R=50\Omega$
 ![[Drawing 2026-11-23 14.41.40.excalidraw]]
 **2.**

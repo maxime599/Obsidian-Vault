@@ -51,7 +51,7 @@ Différence application et fonction : :: Application = Tout élément de l'ensem
 > - $E$ est ==l'ensemble de départ==, $F$ ==l'ensemble d'arrivée==.
 > - $y$ est ==l'**image** de $x$==.
 > - $x$ est un ==**antécédent** de $y$== (il peut y en avoir zéro, un ou plusieurs).
-<!--SR:!2026-12-14,67,310!2026-12-14,67,310!2027-05-28,189,310!2027-05-29,190,310-->
+<!--SR:!2027-10-02,290,330!2027-10-03,291,330!2027-05-28,189,310!2027-05-29,190,310-->
 
 
 ## 2. Restriction d'une application

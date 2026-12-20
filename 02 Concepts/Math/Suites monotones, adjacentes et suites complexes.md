@@ -40,15 +40,15 @@ if (cache && cache.headings) {
 
 - **Théorème 7 (Convergence des suites monotones) :** 
   - Si $u$ est croissante et majorée (voir [[Suites majorées, minorées, bornées]]), elle est :: convergente (et $\lim u_n = \sup\{u_n\}$). Si elle n'est pas majorée, $\lim u_n = +\infty$.
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2027-01-18,29,270-->
   - Si $u$ est décroissante et minorée, elle est convergente (et $\lim u_n = \inf\{u_n\}$). Si elle n'est pas minorée, $\lim u_n = -\infty$.
 
 > [!abstract] **Définition 10 (Suites adjacentes)**
 > Soient $u$ et $v$ deux suites réelles. On dit qu'elles sont **adjacentes** si :: l'une est croissante, l'autre décroissante, et que $\lim_{n \to +\infty} (v_n - u_n) = 0$.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-01-30,41,290-->
 
 - **Théorème des suites adjacentes :** Si $u$ et $v$ sont adjacentes, alors :: elles convergent et ont la même limite.
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-24,12,270-->
 
 
 ## 2. Suites à valeurs complexes
@@ -57,7 +57,7 @@ if (cache && cache.headings) {
 > On dit qu'une suite complexe $(u_n)$ est **convergente** s'il existe $l \in \mathbb{C}$ tel que $\lim_{n \to +\infty} \vert{}u_n - l\vert{} = 0$.
 
 - **Théorème 10 :** Une suite complexe $u$ converge si et seulement si :: ses suites réelles $\operatorname{Re}(u)$ et $\operatorname{Im}(u)$ convergent, et $\lim u_n = \lim \operatorname{Re}(u_n) + j \lim \operatorname{Im}(u_n)$.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-01-16,31,270-->
 
 
 ## Concepts liés

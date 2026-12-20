@@ -50,7 +50,7 @@ if (cache && cache.headings) {
 **Générateur Basses Fréquences (GBF)** :
 ??
 - Source de tension délivrant des signaux périodiques de formes variées (sinusoïdal, carré, triangulaire).
-<!--SR:!2027-04-14,153,310!2026-12-04,59,310-->
+<!--SR:!2027-04-14,153,310!2027-08-15,252,330-->
 
 
 ## 2. Mesure et observation
@@ -58,7 +58,7 @@ if (cache && cache.headings) {
 **Multimètre numérique** :
 ??
 - Appareil polyvalent permettant de mesurer plusieurs grandeurs physiques : tension (voltmètre), intensité (ampèremètre), résistance (ohmmètre) et capacité (capacimètre).
-<!--SR:!2026-12-14,67,310!2027-07-18,231,330-->
+<!--SR:!2027-10-04,292,330!2027-07-18,231,330-->
 
 **Oscilloscope** :
 ??
@@ -71,16 +71,16 @@ if (cache && cache.headings) {
 Lors de la mesure ou de l'observation d'un signal :
 
 - **Couplage DC (*Direct Current*)** ::: Conserve la totalité du signal (composante continue $+$ composante alternative).
-<!--SR:!2026-12-10,63,310!2026-12-06,61,310-->
+<!--SR:!2027-09-09,271,330!2027-08-24,261,330-->
 - **Couplage AC (*Alternating Current*)** ::: Filtre la composante continue pour ne conserver et n'afficher que la composante alternative du signal.
-<!--SR:!2027-05-06,172,310!2026-12-11,64,310-->
+<!--SR:!2027-05-06,172,310!2027-09-13,275,330-->
 
 
 ## 4. Connectique de laboratoire
 
 - **Câbles ==Banane==** : Principalement utilisés pour les connexions de puissance et les mesures en courant continu (multimètre, alimentation).
 - **Câbles ==BNC**== : Câbles coaxiaux utilisés pour acheminer des signaux à haute fréquence ou haute précision sans interférences (GBF, oscilloscope).
-<!--SR:!2026-12-05,60,310!2027-02-19,109,310-->
+<!--SR:!2027-08-19,256,330!2027-02-19,109,310-->
 
 
 ## Concepts liés

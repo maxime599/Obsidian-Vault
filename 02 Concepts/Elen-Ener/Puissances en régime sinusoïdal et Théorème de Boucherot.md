@@ -40,15 +40,15 @@ if (cache && cache.headings) {
 
 Soit un dipôle soumis à $u(t)$ et traversé par $i(t)$, déphasés d'un angle $\varphi = \varphi_u - \varphi_i$ :
 - **Puissance instantanée** : $p(t) =$:: $u(t) \cdot i(t)$
-<!--SR:!2026-12-20,28,250-->
-- **Puissance active $P$** (en Watts, W) ::$$P = U \cdot I \cos\varphi$$
-<!--SR:!2026-12-12,25,270-->
-- **Puissance réactive $Q$** (en Volt-Ampères Réactifs, VAR) ::$$Q = U \cdot I \sin\varphi$$
-<!--SR:!2026-12-12,25,270-->
-- **Puissance apparente $S$** (en Volt-Ampères, VA) ::$$S = U \cdot I = \sqrt{P^2 + Q^2}$$
-<!--SR:!2027-01-21,49,250-->
+<!--SR:!2027-03-28,98,270-->
+- **Puissance active $P$** (en Watts, W) $$P = \sqrt{ 3 }U \cdot I \cos\varphi$$
+
+- **Puissance réactive $Q$** (en Volt-Ampères Réactifs, VAR) $$Q = \sqrt{ 3 }U \cdot I \sin\varphi$$
+
+- **Puissance apparente $S$** (en Volt-Ampères, VA) $$S = \sqrt{ 3 }U \cdot I = \sqrt{P^2 + Q^2}$$
+
 - **Facteur de puissance $k$** ::$$k = \cos\varphi = \frac{P}{S}$$
-<!--SR:!2026-12-07,20,230-->
+<!--SR:!2027-01-11,26,230-->
 
 
 ## 2. Interprétation du signe de la puissance réactive $Q$

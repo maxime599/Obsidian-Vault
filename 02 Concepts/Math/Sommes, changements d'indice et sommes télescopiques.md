@@ -75,7 +75,7 @@ Le changement d'indice permet de modifier les bornes de la somme ou de simplifie
 ## 4. Sommes télescopiques
 
 Lors d'une somme de différences de termes consécutifs, tous les termes intermédiaires s'annulent deux à deux ::$$\sum_{k=m}^{n} (a_{k+1} - a_k) = a_{n+1} - a_m$$
-<!--SR:!2026-12-15,47,290-->
+<!--SR:!2027-06-24,190,310-->
 
 
 ## 5. Sommes usuelles

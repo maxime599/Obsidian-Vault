@@ -34,27 +34,28 @@ if (cache && cache.headings) {
 ## 1. Définitions et éléments cardinaux d'un système centré
 
 - **Système centré :** Série de milieux transparents séparés par des dioptres et/ou des miroirs ayant le même axe optique (vérifiant le stigmatisme approché et l'aplanétisme de Gauss).
-- **Plans principaux ($P, P'$) :** Plans conjugués pour lesquels le grandissement transversal vaut $\gamma = +1$. Leurs intersections avec l'axe optique définissent les **points principaux** $H$ et $H'$.
-- **Distances focales :** $f = \overline{HF}$ (objet) et $f' = \overline{H'F'}$ (image).
-- **Points nodaux ($N, N'$) :** Points conjugués pour lesquels le grossissement angulaire vaut $G = +1$.
-- **Vergence du système :**
-  $$\Phi = \frac{n'}{f'} = -\frac{n}{f}$$
+- **Plans principaux ($P, P'$) :** Plans conjugués pour lesquels le grandissement transversal vaut ==$\gamma = +1$==. Leurs intersections avec l'axe optique définissent les **points principaux** $H$ et $H'$.
+- **Distances focales** (système centré) : ::$f = \overline{HF}$ (objet) et $f' = \overline{H'F'}$ (image).
+<!--SR:!2026-12-26,14,290-->
+- **Points nodaux ($N, N'$) :** Points conjugués pour lesquels :: le grossissement angulaire vaut $G = +1$.
+<!--SR:!2026-12-26,14,290-->
+- **Vergence du système** (système centré) :  ::$$\Phi = \frac{n'}{f'} = -\frac{n}{f}$$
+<!--SR:!2026-12-14,2,190-->
 
 
 ## 2. Relations de conjugaison et grandissement
 
-- **Origine aux points principaux $H$ et $H'$ (Relation de Descartes) :**
-  $$\frac{n'}{\overline{H'A'}} - \frac{n}{\overline{HA}} = \Phi \quad \Longleftrightarrow \quad \frac{\overline{H'F'}}{\overline{H'A'}} + \frac{\overline{HF}}{\overline{HA}} = 1$$
+- **Origine aux points principaux $H$ et $H'$ (Relation de Descartes) :**:$$\frac{n'}{\overline{H'A'}} - \frac{n}{\overline{HA}} = \Phi \quad \Longleftrightarrow \quad \frac{\overline{H'F'}}{\overline{H'A'}} + \frac{\overline{HF}}{\overline{HA}} = 1$$
 - **Origine aux foyers $F$ et $F'$ (Relation de Newton) :**
   $$\overline{FA} \cdot \overline{F'A'} = f \cdot f'$$
-- **Grandissement transversal :**
-  $$\gamma = \frac{\overline{H'A'}}{\overline{HA}} = -\frac{\overline{F'A'}}{f'} = -\frac{f}{\overline{FA}}$$
+- **Grandissement transversal :** (système centré)::$$\gamma = \frac{\overline{H'A'}}{\overline{HA}} = -\frac{\overline{F'A'}}{f'} = -\frac{f}{\overline{FA}}$$
+<!--SR:!2026-12-20,8,250-->
 
 
 ## 3. Association de systèmes centrés et formule de Gullstrand
 
-Pour deux systèmes $S_1$ et $S_2$ séparés par un intervalle optique $\Delta = \overline{F'_1F_2}$ et une épaisseur optique entre plans principaux $e = \overline{H'_1H_2}$, la **formule de Gullstrand** permet de calculer la vergence globale $\Phi$ du système équivalent :
-$$\Phi = \Phi_1 + \Phi_2 - \frac{e}{N}\Phi_1\Phi_2$$
+Pour deux systèmes $S_1$ et $S_2$ séparés par un intervalle optique $\Delta = \overline{F'_1F_2}$ et une épaisseur optique entre plans principaux $e = \overline{H'_1H_2}$, la **formule de Gullstrand** permet de calculer la vergence globale $\Phi$ du système équivalent ::$$\Phi = \Phi_1 + \Phi_2 - \frac{e}{N}\Phi_1\Phi_2$$
+<!--SR:!2026-12-24,12,270-->
 *(Où $N$ est l'indice du milieu intermédiaire).*
 
 - **Cas du doublet de lentilles minces dans l'air ($n = N = n' = 1$) :**

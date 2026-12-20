@@ -46,7 +46,7 @@ Loi des mailles
 > [!theorem] Principe
 > La somme algébrique des tensions le long d'une maille orientée est égale à zéro :
 > $$\sum U_k = 0$$
-<!--SR:!2026-12-06,61,310-->
+<!--SR:!2027-08-25,262,330-->
 
 En orientant la maille selon un sens de parcours choisi :
 - Une tension dans le sens du parcours intervient positivement (ou négativement selon l'orientation choisie des flèches).
@@ -59,7 +59,7 @@ En orientant la maille selon un sens de parcours choisi :
 ## 2. Loi des nœuds
 
 Un **nœud** est ==un point d'interconnexion reliant au moins trois conducteurs==.
-<!--SR:!2026-12-04,59,310-->
+<!--SR:!2027-08-16,253,330-->
 
 Loi des nœuds
 ?

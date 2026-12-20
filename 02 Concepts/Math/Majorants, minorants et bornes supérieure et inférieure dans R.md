@@ -43,7 +43,7 @@ if (cache && cache.headings) {
 Soit $A$ une partie de $\mathbb{R}$.
 
 - **Majorée** :: $\exists M \in \mathbb{R}, \, \forall x \in A, \, x \le M$. $M$ est un *majorant* de $A$.
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-09-14,276,330-->
 - **Minorée** :: $\exists m \in \mathbb{R}, \, \forall x \in A, \, m \le x$. $m$ est un *minorant* de $A$.
 <!--SR:!2027-05-27,188,310-->
 - **Bornée** :: $A$ est à la fois majorée et minorée.
@@ -53,7 +53,7 @@ Soit $A$ une partie de $\mathbb{R}$.
 ## 2. Maximum et Minimum
 
 - **Maximum ($\max$)** :: Si $A$ est majorée et que son majorant appartient à $A$, cet élément est unique et constitue le maximum : $\max(A) \in A$.
-<!--SR:!2026-12-09,62,310-->
+<!--SR:!2027-09-06,268,330-->
 - **Minimum ($\min$)** :: Si $A$ est minorée et que son minorant appartient à $A$, cet élément est unique et constitue le minimum : $\min(A) \in A$.
 <!--SR:!2027-05-07,173,310-->
 
@@ -64,7 +64,7 @@ Soit $A$ une partie non vide de $\mathbb{R}$ :
 - **Borne supérieure ($\sup(A)$)** :: Si $A$ est majorée, l'ensemble des majorants de $A$ admet un plus petit élément, noté $\sup(A)$.
 <!--SR:!2027-03-06,114,290-->
 - **Borne inférieure ($\inf(A)$)** :: Si $A$ est minorée, l'ensemble des minorants de $A$ admet un plus grand élément, noté $\inf(A)$.
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-01-12,31,290-->
 
 
 ## 4. Distinction entre Borne Supérieure et Maximum

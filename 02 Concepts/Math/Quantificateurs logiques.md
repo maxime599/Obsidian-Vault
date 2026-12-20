@@ -51,9 +51,9 @@ if (cache && cache.headings) {
 Pour nier une proposition quantifiée, on transforme le quantificateur et on prend la négation de l'assertion :
 
 - $\text{non}(\forall x \in E, \, P(x)) \iff$::$\exists x \in E, \, \text{non}(P(x))$
-<!--SR:!2026-12-09,62,310-->
+<!--SR:!2027-09-04,266,330-->
 - $\text{non}(\exists x \in E, \, P(x)) \iff$::$\forall x \in E, \, \text{non}(P(x))$
-<!--SR:!2026-12-12,65,310-->
+<!--SR:!2027-09-16,278,330-->
 
 
 ## 3. Importance de l'ordre des quantificateurs

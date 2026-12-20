@@ -41,7 +41,7 @@ Une onde lumineuse sinusoïdale est caractérisée par :
 - **Sa fréquence $f$**, inverse de la période temporelle $T$.
 - **Sa pulsation $\omega$** : $\omega = 2\pi f$.
 - **Sa longueur d'onde** :: $\lambda = v \cdot T = \frac{v}{f}$.
-<!--SR:!2026-12-06,24,270-->
+<!--SR:!2027-03-07,91,290-->
 
 
 ## 2. Vitesse de propagation et indice de réfraction

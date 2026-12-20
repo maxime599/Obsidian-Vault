@@ -37,14 +37,14 @@ if (cache && cache.headings) {
 ## 1. Pôles et évaluation
 
 - **Pôles** : Soit $F(X)$ une fraction rationnelle non nulle de représentant irréductible $\frac{N(X)}{D(X)}$. Un **pôle d'ordre $n$** de $F(X)$ est :: une racine d'ordre $n$ de $D(X)$.
-<!--SR:!2026-12-11,12,270-->
+<!--SR:!2027-01-25,44,290-->
 - **Évaluation et fonction rationnelle** : Pour tout $x \in \mathbb{K}$ qui n'est pas un pôle ($D(x) \neq 0$), la valeur de $F(X)$ en $x$ est $F(x) = \frac{N(x)}{D(x)}$. On associe ainsi à $F(X)$ une **fonction rationnelle** définie sur $\mathbb{K}$ privé de ses pôles.
 
 
 ## 2. Degré d'une fraction rationnelle
 
 - **Définition** : Le degré d'une fraction rationnelle non nulle $F(X)$ de représentant irréductible $\frac{N(X)}{D(X)}$ est l'entier relatif ::$$\deg(F(X)) = \deg(N(X)) - \deg(D(X))$$
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-11,61,310-->
   La fraction rationnelle nulle a par convention un degré égal à $-\infty$.
 - **Propriétés** : 
   - La formule $\deg(F(X)) = \deg(A(X)) - \deg(B(X))$ est valable quelle que soit la représentation $\frac{A(X)}{B(X)}$.

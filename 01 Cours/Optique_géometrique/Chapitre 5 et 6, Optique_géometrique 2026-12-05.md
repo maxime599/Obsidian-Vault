@@ -11,7 +11,7 @@ tags:
 Concepts:
 Ressources:
 ---
-
+:àp
 ```dataviewjs
 let current = dv.current();
 let pages = dv.pages(`"${current.file.folder}"`)

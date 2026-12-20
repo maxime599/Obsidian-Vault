@@ -49,7 +49,7 @@ On pose $\overline{\mathbb{R}} = \mathbb{R} \cup \{-\infty ; +\infty\}$ avec la 
 
 > [!abstract] **Définition 8 (Suite de limite $+\infty$)**
 > On dit que la suite $u$ a pour **limite $+\infty$** si :: $$\forall A \in \mathbb{R}, \quad \exists N \in \mathbb{N}, \quad \forall n \in \mathbb{N}, \quad n \ge N \implies u_n \ge A$$
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-02-02,44,290-->
 > On écrit $\lim u = +\infty$ ou $u_n \xrightarrow[n \to +\infty]{} +\infty$.
 
 > [!abstract] **Définition 9 (Suite de limite $-\infty$)**
@@ -58,7 +58,7 @@ On pose $\overline{\mathbb{R}} = \mathbb{R} \cup \{-\infty ; +\infty\}$ avec la 
 > On écrit $\lim u = -\infty$ ou $u_n \xrightarrow[n \to +\infty]{} -\infty$.
 
 - **Limite par comparaison :** Si $u_n \le v_n$ et $\lim u_n = +\infty$, alors :: $\lim v_n = +\infty$.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 
 ## Concepts liés

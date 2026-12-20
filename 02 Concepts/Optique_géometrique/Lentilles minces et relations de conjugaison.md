@@ -41,29 +41,29 @@ if (cache && cache.headings) {
 ## 2. Relations de conjugaison et foyers
 
 ### A. Origine au centre optique $O$ (Formule des opticiens et Descartes)
-En considérant une lentille d'indice $n$ placée dans l'air ($n_{\text{air}} = 1$) et en appliquant successivement les relations de dioptres pour un objet $A$ donnant une image intermédiaire $A_i$ puis $A'$ :
-$$\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = (n-1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)$$
+En considérant une lentille d'indice $n$ placée dans l'air ($n_{\text{air}} = 1$) et en appliquant successivement les relations de dioptres pour un objet $A$ donnant une image intermédiaire $A_i$ puis $A'$ ::$$\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = (n-1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)$$
+<!--SR:!2026-12-28,16,290-->
 - **Foyer objet $F$ et Foyer image $F'$ :** 
   - Si l'objet est à l'infini, l'image se forme au foyer image $F'$ avec la distance focale image $f' = \overline{OF'}$.
   - Si l'objet est au foyer objet $F$ (distance focale objet $f = \overline{OF}$), l'image est rejetée à l'infini.
-- **Relation de conjugaison de Descartes :**
-  $$\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f'}$$
+- **Relation de conjugaison de Descartes** pour les lentilles minces avec la distance focale image $f'$ :: $$\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f'}$$
+<!--SR:!2026-12-20,8,250-->
 
 ### B. Origine aux foyers (Relation de Newton)
-En posant $\overline{FA}$ et $\overline{F'A'}$ les distances algébriques par rapport aux foyers :
-$$\overline{FA} \cdot \overline{F'A'} = f \cdot f' = -f'^2$$
+En posant $\overline{FA}$ et $\overline{F'A'}$ les distances algébriques par rapport aux foyers (Relation de Newton pour les lentilles minces)::$$\overline{FA} \cdot \overline{F'A'} = f \cdot f' = -f'^2$$
+<!--SR:!2026-12-23,11,270-->
 
 ### C. Vergence de la lentille
-- **Dans l'air** (en dioptries $\delta$ ou $\text{m}^{-1}$) :
-  $$\Phi = \frac{1}{f'} = -\frac{1}{f}$$
+- Vergence de la lentille **Dans l'air** (en dioptries $\delta$ ou $\text{m}^{-1}$) ::$$\Phi = \frac{1}{f'} = -\frac{1}{f}$$
+<!--SR:!2026-12-22,10,270-->
 - **Cas général** (indices $n_e$ et $n_s$ d'entrée et de sortie) :
   $$\Phi = \frac{n_s}{f'} = -\frac{n_e}{f}$$
 
 
 ## 3. Lentilles accolées
 
-L'association de deux lentilles minces accolées de centres optiques confondus et de vergences $\Phi_1$ et $\Phi_2$ est équivalente à une lentille unique telle que :
-$$\frac{1}{f'} = \frac{1}{f'_1} + \frac{1}{f'_2} \quad \Longleftrightarrow \quad \Phi = \Phi_1 + \Phi_2$$
+L'association de deux lentilles minces accolées de centres optiques confondus et de vergences $\Phi_1$ et $\Phi_2$ est équivalente à une lentille unique telle que ::$$\frac{1}{f'} = \frac{1}{f'_1} + \frac{1}{f'_2} \quad \Longleftrightarrow \quad \Phi = \Phi_1 + \Phi_2$$
+<!--SR:!2026-12-27,15,290-->
 
 
 ## Concepts liés

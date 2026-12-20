@@ -10,6 +10,7 @@ tags:
   - Elen-Ener
 Concepts:
   - "[[Systèmes triphasés (Tensions simples et composées)]]"
+  - "[[Puissances en régime triphasé et relèvement du facteur de puissance]]"
 Ressources:
   - "[[ENER1 triphasé.pdf]]"
 ---

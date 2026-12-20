@@ -1,0 +1,1 @@
+unsigned int Longueur_chaine(const char *);

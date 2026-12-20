@@ -52,24 +52,24 @@ if (cache && cache.headings) {
 
 > [!abstract] **Définition 12 (Série)**
 > Soit $(u_k)_{k \ge 0}$ une suite complexe. Pour tout $n \in \mathbb{N}$, on pose la somme partielle :: $$S_n = \sum_{k=0}^{n} u_k$$
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-02-03,45,290-->
 > La suite $(S_n)_{n \ge 0}$ s'appelle la ::**série** de terme général $u_k$, notée $\sum_{k \ge 0} u_k$.
-<!--SR:!2026-12-04,1,210-->
+<!--SR:!2026-12-21,5,210-->
 
 > [!abstract] **Définition 13 (Série convergente)**
 > Si la suite des sommes partielles $(S_n)$ converge vers une limite $S$, on dit que :: la série $\sum_{k \ge 0} u_k$ est **convergente de somme $S$**, et on note $S = \sum_{k=0}^{+\infty} u_k$.
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-22,10,250-->
 
 - **Propriété 8 :** Si la série converge, alors son terme général tend nécessairement vers :: $0$ ($\lim_{n \to +\infty} u_n = 0$). La réciproque est fausse (ex: série harmonique).
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - **Propriété 9 (Série géométrique) :** La série géométrique $\sum_{k \ge 0} z^k$ converge si et seulement si $|z| < 1$, et sa somme vaut ::$$\sum_{k=0}^{+\infty} z^k = \frac{1}{1 - z}$$
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-01-28,39,290-->
 
 
 ## 3. Application aux probabilités (Loi géométrique)
 
 - **Propriété 10 (Loi géométrique) :** Soient $p \in ]0 ; 1[$ et $q = 1 - p$. Si une variable aléatoire $X$ représente le rang du premier succès dans une suite d'épreuves de Bernoulli indépendantes (voir [[Loi de Bernoulli]]), alors pour tout $k \in \mathbb{N}^*$ :  $\mathbb{P}(X = k) =$::$q^{k-1} p$
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
   On dit que $X$ suit la **loi géométrique** de paramètre $p$, avec $\sum_{k=1}^{+\infty} \mathbb{P}(X = k) = 1$.
 
 

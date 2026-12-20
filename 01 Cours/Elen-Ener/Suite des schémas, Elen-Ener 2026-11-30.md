@@ -94,6 +94,6 @@ V3 avec détécteur de présence
 ## À retenir
 -
 ## Travail à faire
-- [ ] ajouter aux concepts (il faut que tu fasses un fiche avec les différents symboles)
+- [x] ajouter aux concepts (il faut que tu fasses un fiche avec les différents symboles)
 
 

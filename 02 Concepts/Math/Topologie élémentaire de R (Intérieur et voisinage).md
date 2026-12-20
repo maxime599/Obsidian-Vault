@@ -51,16 +51,16 @@ La valeur absolue d'un nombre réel correspond à son module, et les propriété
 > $$\forall y \in \mathbb{R}, \quad \vert{}y - x\vert{} \le \epsilon \implies y \in \mathcal{A}$$
 
 - **Remarque :** Autrement dit, $x$ appartient à l'intérieur de $\mathcal{A}$ s'il existe $\epsilon > 0$ tel que :: $[x - \epsilon ; x + \epsilon] \subset \mathcal{A}$.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - **Exemple :** L'intérieur de l'intervalle $]0 ; 1]$ est l'intervalle :: ouvert $]0 ; 1[$.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 > [!abstract] **Définition 3 (Voisinage d'un réel)**
 > Soit $x$ un réel. On appelle **voisinage de $x$** :: toute partie $\mathcal{V}$ de $\mathbb{R}$ telle que $x$ appartienne à l'intérieur de $\mathcal{V}$.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-01-23,38,290-->
 
 - **Remarque :** Si $\mathcal{V}$ est un voisinage de $x$, alors il existe :: $\epsilon > 0$ tel que $[x - \epsilon ; x + \epsilon] \subset \mathcal{V}$.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2027-01-14,29,270-->
 
 
 ## Concepts liés

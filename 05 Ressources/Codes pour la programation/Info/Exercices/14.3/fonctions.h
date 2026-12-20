@@ -1,0 +1,1 @@
+void Echangef(float * x, float * y);

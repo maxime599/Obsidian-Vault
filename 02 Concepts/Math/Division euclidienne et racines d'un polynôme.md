@@ -38,7 +38,7 @@ if (cache && cache.headings) {
 ## 1. Division euclidienne dans $\mathbb{K}[X]$
 
 Soient $A(X)$ et $B(X)$ deux polynômes avec $B(X) \neq 0$. Il existe un unique couple $(Q(X), R(X))$ tel que ::$$\begin{cases} A(X) = B(X)Q(X) + R(X) \\ \deg(R(X)) < \deg(B(X)) \end{cases}$$
-<!--SR:!2026-12-17,27,270-->
+<!--SR:!2027-04-01,102,290-->
 - $Q(X)$ est le quotient et $R(X)$ le reste.
 - Si $R(X) = 0$, $A(X)$ est divisible par $B(X)$ (multiple).
 
@@ -61,7 +61,7 @@ L'ordre de multiplicité $k$ d'une racine $\alpha$ est :: le plus grand entier t
 
 **Caractérisation par les dérivées** :
 $\alpha$ est une racine d'ordre de multiplicité $n$ de $P(X)$ si et seulement si ::$$\begin{cases} P(\alpha) = P'(\alpha) = P''(\alpha) = \dots = P^{(n-1)}(\alpha) = 0 \\ P^{(n)}(\alpha) \neq 0 \end{cases}$$
-<!--SR:!2026-12-16,26,270-->
+<!--SR:!2027-03-24,98,290-->
 
 
 ## Concepts liés

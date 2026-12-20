@@ -38,19 +38,19 @@ if (cache && cache.headings) {
 
 > [!abstract] **Définition 6 (Suite extraite)**
 > Soit $u$ une suite réelle définie à partir du rang $n_0$. On appelle **suite extraite** (ou sous-suite) de $u$ toute suite $v = u \circ \varphi$ où $\varphi : \mathbb{N} \cap [n_0 ; +\infty[ \to \mathbb{N}$ est une application strictement croissante. On a alors pour tout entier $n \ge n_0$ :: $$v_n = u_{\varphi(n)}$$
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-24,12,270-->
 
 - **Propriété :** Si une suite $u$ converge vers une limite $l$, alors toute suite extraite de $u$ :: converge également vers $l$.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - **Théorème 4 :** Une suite réelle $u$ est convergente si et seulement si les deux suites extraites $(u_{2n})$ et $(u_{2n+1})$ sont :: convergentes et de même limite.
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-24,12,270-->
 
 
 ## 2. Théorème de Bolzano-Weierstrass
 
 > [!abstract] **Théorème 9 (Bolzano-Weierstrass)**
 > Si une suite réelle $u$ est bornée (voir [[Suites majorées, minorées, bornées]]), alors elle admet :: au moins une suite extraite convergente.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-26,10,250-->
 
 
 ## Concepts liés

@@ -9,6 +9,12 @@ tags:
   - cours
   - Math
 Concepts:
+  - "[[Topologie élémentaire de R (Intérieur et voisinage)]]"
+  - "[[Convergence et opérations sur les limites finies d'une suite]]"
+  - "[[Suites extraites et théorème de Bolzano-Weierstrass]]"
+  - "[[Droite réelle achevée et limites infinies d'une suite]]"
+  - "[[Suites monotones, adjacentes et suites complexes]]"
+  - "[[Suites géométriques, séries et loi géométrique]]"
 Ressources:
 ---
 

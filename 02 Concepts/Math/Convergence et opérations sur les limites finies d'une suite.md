@@ -48,7 +48,7 @@ if (cache && cache.headings) {
  ?
 > $$\forall \epsilon \in ]0 ; +\infty[, \quad \exists N \in \mathbb{N}, \quad \forall n \in \mathbb{N}, \quad n \ge N \implies |u_n - l| \le \epsilon$$
 > La suite est dite divergente sinon.
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-23,11,270-->
 
 - **Caractérisation topologique :** Pour tout voisinage $\mathcal{V}$ de $l$, $$\exists N \in \mathbb{N}, \forall n \in \mathbb{N}, n \ge N \implies u_n \in \mathcal{V}$$
 - **Unicité :** Si la limite $l$ existe, elle est unique et on note $\lim u = l$ ou $\lim_{n \to +\infty} u_n = l$ (voir [[Limite d'une suite]]).
@@ -63,10 +63,10 @@ if (cache && cache.headings) {
   - Si $l \ne 0$, la suite $\left(\frac{1}{u_n}\right)$ converge vers $\frac{1}{l}$.
 
 - **Passage à la limite pour une inégalité large :** Si $u_n \le v_n$ à partir d'un certain rang et que les deux suites convergent, alors :: $\lim u_n \le \lim v_n$.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 - **Limite par encadrement / Théorème des gendarmes :** Soient $(u_n), (v_n), (w_n)$ telles que $u_n \le v_n \le w_n$. Si $(u_n)$ et $(w_n)$ convergent vers la même limite $l$, alors :: $(v_n)$ converge vers $l$ (voir [[Théorème d'encadrement (des gendarmes)]]).
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 
 
 ## Concepts liés

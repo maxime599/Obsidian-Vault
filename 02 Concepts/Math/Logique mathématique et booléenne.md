@@ -59,11 +59,11 @@ L'assertion « Si $P$ alors $Q$ » est **fausse uniquement lorsque $P$ est vraie
 - $P$ est une **condition suffisante** pour avoir $Q$.
 - $Q$ est une **condition nécessaire** pour avoir $P$.
 - **Réciproque** : La réciproque de $P \implies Q$ est l'implication :: $Q \implies P$ (une implication vraie n'implique pas que sa réciproque le soit).
-<!--SR:!2026-12-13,66,310-->
+<!--SR:!2027-09-27,288,330-->
 
 ### L'équivalence ($P \iff Q$)
 L'assertion « $P$ si et seulement si $Q$ » est vraie si :: $P$ et $Q$ ont exactement la même valeur de vérité.$$[P \iff Q] \iff [(P \implies Q) \text{ et } (Q \implies P)]$$
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-09-11,273,330-->
 
 
 ## 3. Théorèmes et lois équivalentes
@@ -71,17 +71,17 @@ L'assertion « $P$ si et seulement si $Q$ » est vraie si :: $P$ et $Q$ ont exac
 > [!theorem] Lois de De Morgan
 > La négation d'une disjonction est la conjonction des négations, et inversement :
 > $\text{non}(P \text{ ou } Q) \iff$::$\text{non}(P) \text{ et } \text{non}(Q)$
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-01,289,330-->
 > $\text{non}(P \text{ et } Q) \iff$::$\text{non}(P) \text{ ou } \text{non}(Q)$
-<!--SR:!2026-12-13,66,310-->
+<!--SR:!2027-09-24,285,330-->
 
 > [!theorem] Équivalences fondamentales de l'implication
 > - Forme disjonctive : $[P \implies Q] \iff$::$[\text{non}(P) \text{ ou } Q]$
-<!--SR:!2026-12-05,15,210-->
+<!--SR:!2027-01-20,45,230-->
 > - Négation de l'implication : $\text{non}(P \implies Q) \iff$::$[P \text{ et } \text{non}(Q)]$
 <!--SR:!2027-02-09,68,290-->
 > - Contraposée : $[P \implies Q] \iff$::$[\text{non}(Q) \implies \text{non}(P)]$
-<!--SR:!2026-12-10,63,310-->
+<!--SR:!2027-09-07,269,330-->
 
 
 ## Concepts liés

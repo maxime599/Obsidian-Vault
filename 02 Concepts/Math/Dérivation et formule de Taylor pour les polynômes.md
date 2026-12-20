@@ -44,16 +44,16 @@ Soit $P(X) = \sum_{k=0}^{+\infty} a_k X^k$. Son **polynôme dérivé** est défi
 
 - **Propriétés** : 
   - $P(X)$ est constant $\iff$::$P'(X) = 0$.
-<!--SR:!2026-12-07,4,250-->
+<!--SR:!2027-02-07,49,290-->
   - Linéarité, règle du produit, règle de la puissance et règle de la composée.
 - **Formule de Leibniz** (dérivée $n$-ième d'un produit) ::$$(PQ)^{(n)}(X) = \sum_{k=0}^{n} \binom{n}{k} P^{(k)}(X) Q^{(n-k)}(X)$$
-<!--SR:!2026-12-19,20,270-->
+<!--SR:!2027-03-03,73,290-->
 
 
 ## 2. Formule de Taylor pour les polynômes
 
 Pour tout polynôme $P(X)$ de degré $n$ et tout $\alpha \in \mathbb{C}$ (Formule de Taylor)::$$P(X) = \sum_{k=0}^{n} \frac{P^{(k)}(\alpha)}{k!} (X - \alpha)^k$$
-<!--SR:!2026-12-18,19,230-->
+<!--SR:!2027-02-23,65,250-->
 $$P(X) = P(\alpha) + \frac{P'(\alpha)}{1!}(X-\alpha) + \frac{P''(\alpha)}{2!}(X-\alpha)^2 + \dots + \frac{P^{(n)}(\alpha)}{n!}(X-\alpha)^n$$
 
 En particulier, pour $\alpha = 0$ :

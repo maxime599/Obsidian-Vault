@@ -42,7 +42,7 @@ Un condensateur est constitué de deux armatures conductrices séparées par un 
 Sa fonction principale est de stocker des charges électriques.
 
 - **Charge électrique ($Q$)** : La quantité de charge accumulée sur ses armatures est proportionnelle à la tension à ses bornes, $Q =$::$$Q = C \cdot U$$
-<!--SR:!2026-12-06,47,250-->
+<!--SR:!2026-12-30,24,230-->
   - $Q$ : charge en coulombs ($\text{C}$)
   - $U$ : tension en volts ($\text{V}$)
   - $C$ : capacité du condensateur en farads ($\text{F}$)
@@ -64,7 +64,7 @@ Sa fonction principale est de stocker de l'énergie sous forme magnétique et de
 - **Grandeur caractéristique ($L$)** :: L'inductance s'exprime en henrys ($\text{H}$).
 <!--SR:!2027-01-19,75,230-->
 - **Relation tension-courant en régime quelconque** ::$$u_L(t) = L \cdot \frac{di(t)}{dt}$$
-<!--SR:!2026-12-04,45,250-->
+<!--SR:!2027-05-13,158,270-->
 
 > [!note] Propriété de continuité
 > Il ne peut **pas y avoir de variation brusque d'intensité** traversant une inductance ($i_L$ est une fonction continue du temps).

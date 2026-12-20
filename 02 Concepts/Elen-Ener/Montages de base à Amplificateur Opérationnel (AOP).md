@@ -45,7 +45,7 @@ Pour tous les montages fonctionnant en **régime linéaire** (présence d'une co
 ?
 * **Court-circuit virtuel** : $\epsilon = e^+ - e^- = 0 \implies e^+ = e^-$
 * **Courants d'entrée nuls** : $I^+ = 0\text{ A}$ et $I^- = 0\text{ A}$
-<!--SR:!2026-12-20,56,310-->
+<!--SR:!2027-08-17,240,330-->
 
 ## 2. Montage Amplificateur Inverseur
 

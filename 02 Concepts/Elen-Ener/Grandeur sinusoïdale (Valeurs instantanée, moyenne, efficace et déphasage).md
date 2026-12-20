@@ -70,7 +70,7 @@ Les grandeurs sinusoïdales s'écrivent :
 ?
 - $u(t) = \hat{U} \cos(\omega t + \varphi_u)$
 - $i(t) = \hat{I} \cos(\omega t + \varphi_i)$
-<!--SR:!2026-12-16,17,250-->
+<!--SR:!2027-02-16,62,270-->
 
 ![[Pasted image 20261102141819.png]]
 

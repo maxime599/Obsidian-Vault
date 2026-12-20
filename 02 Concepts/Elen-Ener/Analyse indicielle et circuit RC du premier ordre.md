@@ -44,7 +44,7 @@ if (cache && cache.headings) {
 ## 1. Principe de l'analyse indicielle
 
 On applique à l'entrée d'un système un échelon de tension $e(t)$ défini par ::$$e(t) = \begin{cases} 0 & \text{pour } t < 0 \\ E & \text{pour } t \ge 0 \end{cases}$$L'objectif est d'observer l'évolution temporelle de la tension en sortie $U_C(t)$.
-<!--SR:!2026-12-07,57,310-->
+<!--SR:!2027-08-09,245,330-->
 
 
 ## 2. Établissement de l'équation différentielle
